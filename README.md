@@ -1,1 +1,1 @@
-# Pokemon-Sword-and-Shield-Ultimate-Plus-Fr
+# Pok-mon-Sword-and-Shield-Ultimate-Plus-FR
