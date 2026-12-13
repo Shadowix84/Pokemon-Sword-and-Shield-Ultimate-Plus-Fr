@@ -1,13 +1,20 @@
-# Dossier de publication
+# Publication
 
-Chaque nouvelle version est préparée dans `publication/[VERSION]/` (exemple : `publication/FR1.2.1.3/`) :
+Avant une publication, Claude dépose ici un dossier `FR1.x.x.x/` avec :
 
-| Fichier | Rôle |
-|---|---|
-| `SwSh_patch_[VERSION].bps` (et variantes `_casual`, `_performance`, `_casual_performance`) | Patchs joints à la release |
-| `release.md` | Texte de la release : Nouveautés · Rappel · Installation · Limites connues · Bugs |
-| `README.md` | README mis à jour |
-| `CHANGELOG.md` | Journal mis à jour |
+- les **quatre patchs** : `SwSh_patch_[VERSION].bps`, `_casual.bps`, `_performance.bps`, `_casual_performance.bps` ;
+- `release.md` : le texte de la release (Nouveautés · Rappel · Installation · Limites connues · Bugs) ;
+- `README.md` et `CHANGELOG.md` à jour ;
+- facultatif : `avertissement_anciennes_versions.md` (première ligne : `<!-- versions: FR1.2.1.3 -->`).
 
-Publier : onglet **Actions → Publier une release → Run workflow**, puis saisir la version.
-La rubrique « ### Corrigé » est ajoutée automatiquement à partir des issues corrigées.
+Pour publier : onglet **Actions** → **Publier une release** → **Run workflow** → taper la version.
+
+La release est créée avec les quatre patchs, les issues corrigées y sont listées puis fermées, l'annonce est publiée dans les Discussions (les anciennes sont fermées) et le dossier est supprimé.
+
+## Issues
+- À l'ouverture, un message confirme la réception et les étiquettes sont posées.
+- « infos manquantes » : demande de précisions, fermeture après 14 jours sans réponse.
+- « mauvaise ROM » et « doublon » : explication puis fermeture.
+- « corrigé – prochaine version » : message au joueur ; fermeture à la publication.
+
+Les patchs à télécharger sont dans les [Releases](https://github.com/Shadowix84/Pokemon-Sword-and-Shield-Ultimate-Plus-Fr/releases).

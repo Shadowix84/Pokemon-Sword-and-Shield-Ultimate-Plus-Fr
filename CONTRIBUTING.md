@@ -1,8 +1,48 @@
-# Participer
+# Aider la traduction
 
-Merci de ton aide !
+Merci de vouloir donner un coup de main ! Voici comment aider, du plus simple au plus utile.
 
-- **Signaler une erreur** : ouvre une [issue](../../issues/new/choose) avec le formulaire. Indique ta version du hack, le lieu, le texte exact et, si possible, une capture d'écran.
-- **Un problème par signalement.**
-- **Ne joins jamais de ROM**, de lien vers une ROM ni de sauvegarde contenant des données personnelles.
-- Les bugs qui existent déjà dans le jeu anglais concernent l'[équipe du hack](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus).
+## 1. Signaler un bug ou une faute
+
+Ouvre une issue avec le formulaire **[Signaler un bug ou une faute](https://github.com/Shadowix84/Pokemon-Sword-and-Shield-Ultimate-Plus-Fr/issues/new/choose)**.
+
+Un bon signalement contient :
+- la version de la traduction et ta version du hack (Standard, Casual, Performance ou les deux) ;
+- l'endroit exact dans le jeu (lieu, personnage, menu ou combat) ;
+- le texte tel qu'il s'affiche ;
+- une capture d'écran, si possible.
+
+Avant d'en ouvrir une, jette un œil aux [issues existantes](https://github.com/Shadowix84/Pokemon-Sword-and-Shield-Ultimate-Plus-Fr/issues) : le problème est peut-être déjà signalé.
+
+## 2. Proposer une meilleure traduction
+
+Une phrase te semble maladroite, un terme mal choisi ? Utilise le formulaire **[Proposer une meilleure traduction](https://github.com/Shadowix84/Pokemon-Sword-and-Shield-Ultimate-Plus-Fr/issues/new/choose)**.
+
+Pour qu'une proposition puisse être reprise, elle doit respecter les choix de la traduction :
+- **tutoiement** dans les dialogues, « vous » dans les menus ;
+- des tournures valables pour un héros **comme** une héroïne ;
+- les noms officiels français d'Épée et Bouclier ;
+- un français familier pour l'argot, sans imiter d'accent ;
+- chaque personnage garde sa façon de parler.
+
+Garde aussi en tête que la place à l'écran est limitée : une proposition plus courte a plus de chances d'être reprise.
+
+## 3. Tester une version
+
+Rien ne remplace une vraie partie. Ce qui aide le plus :
+
+- [ ] La version Casual ou Performance, moins jouée
+- [ ] Les **libellés de menu** ne sont pas coupés (équipe, sac, PC, options)
+- [ ] Les **dialogues** de ta zone s'affichent en entier, sans anglais ni portugais
+- [ ] Les accents s'affichent correctement
+
+## 4. Poser une question ou discuter
+
+Pour une question sur l'installation, un avis ou une idée, passe par les **[Discussions](https://github.com/Shadowix84/Pokemon-Sword-and-Shield-Ultimate-Plus-Fr/discussions)** plutôt que par une issue : les issues servent uniquement aux bugs et aux propositions de traduction.
+
+## Ce qu'il ne faut pas faire
+
+- Partager ou demander une ROM : seul le patch est distribué.
+- Envoyer des pull requests : la traduction est générée par des outils qui ne sont pas dans ce dépôt. Passe par les formulaires, c'est plus rapide.
+
+Merci de rester bienveillant dans les échanges : voir le [code de conduite](CODE_OF_CONDUCT.md).

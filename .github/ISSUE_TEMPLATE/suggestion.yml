@@ -1,10 +1,23 @@
-name: Proposer une amélioration
-description: Une idée pour la traduction
+name: Proposer une meilleure traduction
+description: Une formulation plus juste, plus naturelle ou plus fidèle au ton du personnage.
 title: "[Suggestion] "
 labels: ["suggestion"]
 body:
-  - type: dropdown
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Les choix de la traduction : tutoiement dans les dialogues, tournures valables pour un héros ou une héroïne,
+        noms officiels français d'Épée et Bouclier, français familier pour l'argot.
+        La place à l'écran est limitée : une proposition courte a plus de chances d'être reprise.
+  - type: input
     id: version
+    attributes:
+      label: Version de la traduction
+      placeholder: FR1.2.1.3
+    validations:
+      required: true
+  - type: dropdown
+    id: rom
     attributes:
       label: Ta version du hack (ROM)
       options:
@@ -12,11 +25,32 @@ body:
         - Casual
         - Performance
         - Casual + Performance
+        - Je ne sais pas
+    validations:
+      required: true
+  - type: input
+    id: lieu
+    attributes:
+      label: Où dans le jeu ?
     validations:
       required: true
   - type: textarea
-    id: idee
+    id: actuel
     attributes:
-      label: Ton idée
+      label: Texte actuel
     validations:
       required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ta proposition
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi ce changement ?
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran

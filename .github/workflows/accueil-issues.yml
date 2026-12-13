@@ -1,0 +1,83 @@
+# Message 1 : dès qu'une issue est ouverte, un message confirme qu'elle est bien reçue et en cours de traitement.
+name: Accueil des issues
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  accueil:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Poser l'étiquette du type de problème
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          CORPS: ${{ github.event.issue.body }}
+        run: |
+          set -euo pipefail
+          ETIQ=$(python3 - <<'PY'
+          import os, re
+          corps = os.environ.get('CORPS') or ''
+          m = re.search(r'### Type de problème\s+(.+)', corps)
+          choix = m.group(1).strip() if m else ''
+          types = {
+              "Faute de traduction ou d'orthographe": 'faute de traduction',
+              'Texte coupé ou qui dépasse': 'texte coupé',
+              'Texte encore en anglais ou en portugais': 'texte non traduit',
+              'Le jeu se fige ou plante': 'bug bloquant',
+          }
+          print(types.get(choix, ''))
+          PY
+          )
+          if [ -n "$ETIQ" ]; then
+            gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=$ETIQ" > /dev/null
+            echo "#$NUM : étiquette « $ETIQ » posée d'après le formulaire" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # version du hack choisie dans le formulaire (rien si « Je ne sais pas »)
+          ROMV=$(printf '%s' "$CORPS" | python3 -c "import re,sys; m=re.search(r'### Ta version du hack \(ROM\)\s+(Casual \+ Performance|Standard|Casual|Performance)', sys.stdin.read()); print('ROM '+m.group(1) if m else '')")
+          if [ -n "$ROMV" ]; then
+            gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=$ROMV" > /dev/null
+            echo "#$NUM : étiquette « $ROMV » posée d'après le formulaire" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Répondre à la nouvelle issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+        run: |
+          set -euo pipefail
+          README="${{ github.server_url }}/${REPO}#vérifier-ta-rom"
+          if [[ ",$LABELS," == *",suggestion,"* ]]; then
+            cat > msg.md <<MSG
+          Merci pour ta proposition ! 🙏
+
+          Elle est bien reçue et **en cours d'examen** : je vérifie qu'elle respecte les choix de la traduction et qu'elle tient à l'écran, puis je te réponds ici.
+
+          Tu recevras un nouveau message si elle est reprise dans une prochaine version.
+
+          *Message automatique*
+          MSG
+          else
+            cat > msg.md <<MSG
+          Merci pour ton signalement ! 🙏
+
+          Ton issue est bien reçue et **en cours de traitement** : je vérifie le problème dans la version indiquée, puis je te réponds ici.
+
+          En attendant, vérifie que :
+          - le patch FR a été appliqué sur la version du jeu anglais qui lui correspond (les empreintes sont [ici](${README})) ;
+          - la version de la traduction et l'endroit dans le jeu sont bien indiqués.
+
+          Tu recevras un nouveau message dès que ce sera corrigé.
+
+          *Message automatique*
+          MSG
+          fi
+          sed -i 's/^          //' msg.md
+          gh api "repos/$REPO/issues/$NUM/comments" -F body=@msg.md > /dev/null

@@ -1,13 +1,24 @@
-![Sword and Shield Ultimate Plus — traduction française](assets/banniere.png)
+<p align="center">
+  <img src="assets/banniere.svg" alt="Pokémon Sword and Shield Ultimate Plus – Traduction française" width="100%">
+</p>
 
-# Pokémon Sword and Shield Ultimate Plus — traduction française
+<p align="center">
+  <img src="https://img.shields.io/badge/patch-en%20cours-orange" alt="Patch en cours">
+  <img src="https://img.shields.io/badge/jeu%20anglais-1.2.1.2-1f6feb" alt="Version anglaise 1.2.1.2">
+  <img src="https://img.shields.io/badge/versions-4-8250df" alt="4 versions">
+</p>
 
-Traduction **non officielle** en français du ROM hack GBA *Pokémon Sword and Shield Ultimate Plus* (version anglaise 1.2.1.2), par **Shadowix84**.
-Elle est **faite par une IA et relue par Shadowix84**.
+# Pokémon Sword and Shield Ultimate Plus – Traduction française
 
-> **Traduction en cours.** Aucun patch français n'est encore disponible.
+Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2, pour ses **quatre versions**, par **Shadowix84**. Elle est faite par une IA et relue par Shadowix84.
 
-**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Liens](#liens) · [Crédits](#crédits)
+> **[Comment jouer](#comment-jouer-quand-le-patch-sortira)** · [Guides](docs/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
+
+> 🚧 **Traduction en cours** : aucun patch français n'est encore disponible.
+
+> ℹ️ **Accord** : Phantonomy, auteur de la version anglaise, **n'a pas encore validé** cette traduction française. Une demande lui a été envoyée ; cette mention sera mise à jour dès sa réponse.
+
+**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
 
 ## Avancement
 | Étape | État |
@@ -46,6 +57,15 @@ Il faut appliquer **deux patchs**, l'un après l'autre. Aucune ROM n'est fournie
 Outil conseillé : [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), qui affiche aussi l'empreinte CRC32 de tes fichiers.
 
 ## Empreintes des ROM
+
+<details>
+<summary>Vérifier sans site internet</summary>
+
+- **Mac** : dans le Terminal, tape `shasum -a 1 ` (avec l’espace), glisse ta ROM dans la fenêtre, puis Entrée.
+- **Windows** : `certutil -hashfile "chemin\de\ta\rom.gba" SHA1`
+
+</details>
+
 Ta ROM doit correspondre exactement à l'une de ces empreintes.
 
 **Rouge Feu (avant le patch anglais)**
@@ -65,17 +85,44 @@ Ta ROM doit correspondre exactement à l'une de ces empreintes.
 | Casual + Performance | `08E52A1A` | `932323d1fa3732d8673d1319fa86ed4df41087b9` | `SwSh_patch_[version]_casual_performance.bps` |
 
 ## Questions fréquentes
-**Quelle version choisir ?** *Standard* est le jeu normal. *Casual* ajoute des vendeurs d'objets à 1 $. *Performance* retire certains personnages du décor pour alléger le jeu.
+<details><summary><b>Quelle version choisir ?</b></summary>
 
-**Le patch français marche-t-il directement sur Rouge Feu ?** Non : il faut d'abord le patch anglais.
+*Standard* est le jeu normal. *Casual* ajoute des vendeurs d'objets à 1 $. *Performance* retire des éléments du décor pour limiter les ralentissements.
+</details>
+<details><summary><b>Le patch français marche-t-il directement sur Rouge Feu ?</b></summary>
 
-**Et RetroAchievements ?** Le hack anglais n'est compatible qu'en versions Standard et Performance. Une ROM traduite a une empreinte différente et ne sera probablement pas reconnue.
+Non : il faut d'abord le patch anglais, et le patch français qui correspond à ta version.
+</details>
+<details><summary><b>Ma sauvegarde anglaise marchera-t-elle ?</b></summary>
 
-**Où trouver les Pokémon et les objets ?** Dans les [guides en français](docs/README.md).
+La traduction ne vise que les textes, donc elle devrait marcher. Ce sera testé avant la première version. Fais toujours une copie de ta sauvegarde.
+</details>
+<details><summary><b>Et RetroAchievements ?</b></summary>
 
-**Le jeu a des bugs ?** Quelques-uns, déjà présents en anglais : [liste et parades](docs/bugs-connus.md).
+Le hack anglais n'est compatible qu'en Standard et Performance. Une ROM traduite a une empreinte différente et ne sera probablement pas reconnue.
+</details>
+<details><summary><b>Sur quel émulateur jouer ? Le jeu a-t-il des bugs ?</b></summary>
 
-**J'ai trouvé une erreur.** Ouvre un [signalement](../../issues/new/choose).
+Voir [Installation](docs/installation.md) et [Bugs connus](docs/bugs-connus.md).
+</details>
+
+## Choix de traduction
+- Tutoiement dans les dialogues, « vous » dans les menus.
+- Tournures valables pour un héros comme une héroïne.
+- Noms officiels français d'Épée et Bouclier (Nabil, Tarak, Sonya, Rosemary…). [Liste](docs/noms-vo-vf.md).
+- Les phrases restées en portugais sont traduites.
+- Français familier pour l'argot britannique, sans imiter d'accent ; onomatopées traduites.
+- Les codes cadeaux ne changent pas.
+
+## Limites prévues
+- Certains noms officiels sont trop longs pour les cases du jeu : ils seront abrégés.
+- Certains textes dessinés en image devront être traités à part.
+
+## Signaler un bug ou proposer une traduction
+Tout passe par les [issues](../../issues/new/choose), avec deux formulaires : **bug ou faute**, et **meilleure traduction**. Voir le [guide de contribution](CONTRIBUTING.md). Pour une question, passe par les [Discussions](../../discussions).
+
+## Historique des versions
+Aucune version publiée. Voir le [journal](CHANGELOG.md).
 
 ## Liens
 - [Hack sur Hackdex](https://www.hackdex.app/hack/sword-and-shield-ultimate-plus) · [Dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) · [Fil PokéCommunity](https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-2.526384/)
@@ -91,3 +138,12 @@ PCL.G crée la première version en portugais (2020). Jean Stars la refait avec 
 - **Shadowix84** : traduction française.
 
 *Projet de fans, sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. Ne partage jamais de ROM ici.*
+
+## In English
+An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.
+
+**Approval:** Phantonomy has **not yet approved** this French translation. A request has been sent; this note will be updated once he replies.
+
+To play once released: apply the English patch from the [official repository](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) to your own FireRed (USA) ROM, then the matching French `.bps` patch. No ROM is distributed here.
+
+**Credits:** PCL.G and Jean Stars (original hack), Phantonomy (English version), Shadowix84 (French translation).
