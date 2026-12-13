@@ -51,7 +51,7 @@ Le jeu anglais utilise les noms anglais ; la traduction reprendra les noms offic
 | Galar Mine | Mine de Galar |
 | Freezington | Hameau Gelé |
 | Wild Area | Terres Sauvages |
-| Rose Tower | Shehroz Tower |
+| Rose Tower | Tour de Shehroz |
 | Isle of Armor | Isolarmure |
 | Crown Tundra | Couronneige |
 

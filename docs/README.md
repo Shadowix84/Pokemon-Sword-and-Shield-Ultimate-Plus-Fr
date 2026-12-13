@@ -3,6 +3,7 @@
 | Guide | Contenu | Révélations ? |
 |---|---|---|
 | [Installation](installation.md) | Patchs, émulateurs, sauvegardes | Non |
+| [**Pokédex**](pokedex/README.md) | Types, talents, statistiques, évolutions, lieux | Oui |
 | [Questions fréquentes](faq.md) | DexNav, talents, chromatiques, Dynamax… | Peu |
 | [Bugs connus](bugs-connus.md) | Problèmes du jeu d’origine et parades | Peu |
 | [Noms anglais et français](noms-vo-vf.md) | Personnages, lieux, termes | Peu |

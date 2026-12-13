@@ -12,7 +12,7 @@
 
 Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2, pour ses **quatre versions**, par **Shadowix84**. Elle est faite par une IA et relue par Shadowix84.
 
-> **[Comment jouer](#comment-jouer-quand-le-patch-sortira)** · [Guides](docs/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
+> **[Comment jouer](#comment-jouer-quand-le-patch-sortira)** · [Guides](docs/README.md) · 📖 [Pokédex](docs/pokedex/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
 
 > 🚧 **Traduction en cours** : aucun patch français n'est encore disponible.
 

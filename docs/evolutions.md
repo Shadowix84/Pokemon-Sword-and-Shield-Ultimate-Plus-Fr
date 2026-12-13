@@ -284,7 +284,7 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Tarinor | Tarinorme | Pierre Foudre |
 | Téraclope | Noctunoir | Tissu Fauche |
 | Stalgamin | Momartik | Femelle + Pierre Aube |
-| Shaymin | Shaymin (Sky) | Gracidée |
+| Shaymin | Shaymin (Céleste) | Gracidée |
 
 ## Génération 5
 
@@ -366,9 +366,9 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Solochi | Diamat | niv. 50 |
 | Diamat | Trioxhydre | niv. 64 |
 | Pyronille | Pyrax | niv. 59 |
-| Boréas | Boréas (Therian) | Miroir Sacré |
-| Fulguris | Fulguris (Therian) | Miroir Sacré |
-| Démétéros | Démétéros (Therian) | Miroir Sacré |
+| Boréas | Boréas (Totémique) | Miroir Sacré |
+| Fulguris | Fulguris (Totémique) | Miroir Sacré |
+| Démétéros | Démétéros (Totémique) | Miroir Sacré |
 
 ## Génération 6
 
@@ -409,7 +409,7 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Pitrouille | Banshitrouye | Câble Link |
 | Grelaçon | Séracrawl | niv. 37 |
 | Sonistrelle | Bruyverne | niv. 48 |
-| Hoopa | Hoopa (Unbound) | Vase Scellé |
+| Hoopa | Hoopa (Déchaîné) | Vase Scellé |
 
 ## Génération 7
 
@@ -429,9 +429,9 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Chrysapile | Lucanon | Pierre Foudre |
 | Crabagarre | Crabominable | Pierre Glace |
 | Bombydou | Rubombelle | niv. 25 |
-| Rocabot | Lougaroc (Midday) | 4am-5pm + niv. 25 ou Pierre Aube |
-| Rocabot | Lougaroc (Midnight) | 8pm-4am + niv. 25 ou Pierre Lune |
-| Rocabot | Lougaroc (Dusk) | 5pm-8pm + niv. 25 ou Pierre Nuit |
+| Rocabot | Lougaroc (Diurne) | De 4 h à 17 h + niv. 25 ou Pierre Aube |
+| Rocabot | Lougaroc (Nocturne) | De 20 h à 4 h + niv. 25 ou Pierre Lune |
+| Rocabot | Lougaroc (Crépusculaire) | De 17 h à 20 h + niv. 25 ou Pierre Nuit |
 | Vorastérie | Prédastérie | niv. 38 |
 | Tiboudet | Bourrinos | niv. 30 |
 | Araqua | Tarenbulle | niv. 22 |
@@ -477,8 +477,8 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Verpom | Dratatin | Pomme Sucrée |
 | Dunaja | Dunaconda | niv. 36 |
 | Embrochet | Hastacuda | niv. 26 |
-| Toxizap | Salarsen (Amped) | Niveau 30 (forme aléatoire) |
-| Toxizap | Salarsen (Low Key) | Niveau 30 (forme aléatoire) |
+| Toxizap | Salarsen (Aigu) | Niveau 30 (forme aléatoire) |
+| Toxizap | Salarsen (Grave) | Niveau 30 (forme aléatoire) |
 | Grillepattes | Scolocendre | niv. 28 |
 | Poulpaf | Krakos | Apprendre Provoc (niv. 35), puis monter d’un niveau |
 | Théffroi | Polthégeist | Théière Ébréchée |
@@ -497,8 +497,8 @@ Classées par génération de la forme évoluée. Les évolutions par échange s
 | Charibari | Pachyradjah | niv. 34 |
 | Fantyrm | Dispareptil | niv. 50 |
 | Dispareptil | Lanssorien | niv. 60 |
-| Wushours | Shifours (Single Strike) | Rouleau des Ténèbres |
-| Wushours | Shifours (Rapid Strike) | Rouleau de l’Eau |
+| Wushours | Shifours (Poing Final) | Rouleau des Ténèbres |
+| Wushours | Shifours (Mille Poings) | Rouleau de l’Eau |
 
 ## Génération 9
 

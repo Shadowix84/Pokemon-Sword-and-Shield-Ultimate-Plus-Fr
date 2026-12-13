@@ -7,7 +7,7 @@
 |---|---|
 | Éthernatos | Pendant l’histoire principale |
 | Zacian, Zamazenta | Retourner dans la Forêt de Sleepwood après avoir battu Tarak |
-| Rayquaza | Battre 8 Dresseurs puis Tarak au défi de la Shehroz Tower |
+| Rayquaza | Battre 8 Dresseurs puis Tarak au défi de la tour de Shehroz |
 | Victini | Retourner dans ta chambre après avoir fini le jeu |
 | Meltan | À Corrifey, une fois Maître |
 | Meloetta | Faire jouer le musicien de Winscor, puis aller au restaurant *Bob’s Your Uncle* de Ludester |
