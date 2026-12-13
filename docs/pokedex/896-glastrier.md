@@ -21,7 +21,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Resting Spot (Couronneige) | Légendaire | 100 |  |
+| Aire de repos (Couronneige) | Légendaire | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

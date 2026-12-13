@@ -30,7 +30,7 @@
 | Terres Sauvages 3 sud | Antre de Raid | 4 |  |
 | Terres Sauvages 3 ouest | Antre de Raid | 4 |  |
 | Terres Sauvages 3 nord | Antre de Raid | 4 |  |
-| Tree Base (Couronneige) | Herbes | 20 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 20 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

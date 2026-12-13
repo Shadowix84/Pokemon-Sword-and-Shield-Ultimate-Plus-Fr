@@ -29,7 +29,7 @@
 |---|---|---:|---|
 | Motorby est | Herbes | 20 |  |
 | Terres Sauvages 4 est | Herbes | 10 |  |
-| Couronneige Graveyard | Sur la carte | 100 |  |
+| Cimetière (Couronneige) | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

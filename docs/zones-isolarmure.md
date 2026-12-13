@@ -47,8 +47,8 @@
 |---|---|---|
 | Herbes | 40-50 | Tritosor 20 %, Pachirisu 20 %, Ceriflor 20 %, Moufflair 10 %, Chaffreux 10 %, Vortente 5 %, Pijako 5 %, Feuiloutan 4 %, Motisma 4 %, Flotoutan 1 %, Flamoutan 1 % |
 | Surf | 40 | Rosabyss |
-| Visibles sur la carte | — | Pachyradjah, Sharpedo, Bekipan, Morpeko (Full Belly), Verpom, Khélocrok, Canarticho de Galar, Roucarnage |
-| Légendaire | — | Shifours (Rapid Strike) |
+| Visibles sur la carte | — | Pachyradjah, Sharpedo, Bekipan, Morpeko (Rassasié), Verpom, Khélocrok, Canarticho de Galar, Roucarnage |
+| Légendaire | — | Shifours (Mille Poings) |
 
 ## Isolarmure 6 (Isle Of Armor 6)
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Isle%20Of%20Armor%206/)
@@ -73,7 +73,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 40-50 | Neitram 20 %, Clic 20 %, Fermite 10 %, Vaututrice 10 %, Limonde 10 %, Aflamanoir 10 %, Couafarel 5 %, Prismillon 5 %, Cocotine 4 %, Mistigrix (Male) 4 %, Trousselin 1 %, Cupcanaille 1 % |
+| Herbes | 40-50 | Neitram 20 %, Clic 20 %, Fermite 10 %, Vaututrice 10 %, Limonde 10 %, Aflamanoir 10 %, Couafarel 5 %, Prismillon 5 %, Cocotine 4 %, Mistigrix (mâle) 4 %, Trousselin 1 %, Cupcanaille 1 % |
 | Visibles sur la carte | — | Duralugon, Némélios, Hexadron, Nigosier, Chevroum |
 | Légendaire | — | Shifours |
 
@@ -82,8 +82,8 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 40-50 | Plumeline 30 %, Crabominable 20 %, Argouste 20 %, Rubombelle 10 %, Lampignon 5 %, Floramantis 5 %, Concombaffe 4 %, Guérilande 4 %, Dodoala 1 %, Météno (Red Meteor) 1 % |
-| Surf | 40 | Froussardine (Solo) |
+| Herbes | 40-50 | Plumeline 30 %, Crabominable 20 %, Argouste 20 %, Rubombelle 10 %, Lampignon 5 %, Floramantis 5 %, Concombaffe 4 %, Guérilande 4 %, Dodoala 1 %, Météno (météore rouge) 1 % |
+| Surf | 40 | Froussardine (Solitaire) |
 | Visibles sur la carte | — | Goupilou, Bekipan, Sharpedo |
 | Légendaire | 50 | Jirachi |
 
@@ -131,7 +131,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 42-52 | Lougaroc 20 %, Météno (Red Meteor) 20 %, Mégapagos 20 %, Aéroptéryx 10 %, Monthracite 10 %, Grolem 5 %, Ptéra 5 %, Charkos 4 %, Tyranocif 4 %, Dolman 1 %, Amonistar 1 % |
+| Herbes | 42-52 | Lougaroc 20 %, Météno (météore rouge) 20 %, Mégapagos 20 %, Aéroptéryx 10 %, Monthracite 10 %, Grolem 5 %, Ptéra 5 %, Charkos 4 %, Tyranocif 4 %, Dolman 1 %, Amonistar 1 % |
 | Visibles sur la carte | 50 | Limonde de Galar, Charbi, Onix |
 
 ---

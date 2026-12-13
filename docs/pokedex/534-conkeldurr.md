@@ -31,7 +31,7 @@
 | Terres Sauvages 3 ouest | Antre de Raid | 4 |  |
 | Terres Sauvages 3 nord | Antre de Raid | 4 |  |
 | Terres Sauvages 3 (volcan) | Antre de Raid | 7 |  |
-| Couronneige Graveyard | Herbes | 5 |  |
+| Cimetière (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -31,8 +31,8 @@
 | Terres Sauvages 1 nord-ouest | Méga Canne | 20 |  |
 | Terres Sauvages 3 (volcan) | Antre de Raid | 7 |  |
 | Terres Sauvages 9 (dragon) | Surf | 20 |  |
-| Couronneige Grassy est | Herbes | 4 |  |
-| Tree Base (Couronneige) | Herbes | 5 |  |
+| Couronneige, plaine est | Herbes | 4 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

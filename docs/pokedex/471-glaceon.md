@@ -27,7 +27,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Resting Spot Entrance (Couronneige) | Herbes | 1 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 1 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

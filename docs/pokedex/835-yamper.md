@@ -39,7 +39,7 @@
 | Terres Sauvages 5 (désert) sud | Antre de Raid | 2 |  |
 | Terres Sauvages 6 ouest | Antre de Raid | 2 |  |
 | Terres Sauvages 6 est | Antre de Raid | 2 |  |
-| Couronneige Graveyard | Sur la carte | 100 |  |
+| Cimetière (Couronneige) | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

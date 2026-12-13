@@ -28,7 +28,7 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Route 10 | Herbes | 10 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 5 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

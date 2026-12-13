@@ -29,8 +29,8 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Hameau Gelé (Couronneige) | Herbes | 10 |  |
-| Couronneige Snowy est | Herbes | 10 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 10 |  |
+| Couronneige, neige est | Herbes | 10 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

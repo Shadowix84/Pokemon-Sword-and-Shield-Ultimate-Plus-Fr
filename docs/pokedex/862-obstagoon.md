@@ -32,7 +32,7 @@
 | Terres Sauvages 8 (spectrale) | Herbes | 5 |  |
 | Terres Sauvages 8 (spectrale) | Antre de Raid | 2 |  |
 | Terres Sauvages 9 (dragon) | Antre de Raid | 2 |  |
-| Couronneige Graveyard | Herbes | 1 |  |
+| Cimetière (Couronneige) | Herbes | 1 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

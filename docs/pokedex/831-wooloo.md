@@ -33,7 +33,7 @@
 | Terres Sauvages 1 nord-est | Antre de Raid | 2 |  |
 | Terres Sauvages 4 est | Sur la carte | 100 |  |
 | Hameau Gelé (Couronneige) | Sur la carte | 100 |  |
-| Couronneige Snowy est | Sur la carte | 100 |  |
+| Couronneige, neige est | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -32,7 +32,7 @@
 | Terres Sauvages 9 (dragon) | Antre de Raid | 2 |  |
 | Isolarmure 7 | Sur la carte | 100 |  |
 | Isolarmure 8 | Sur la carte | 100 |  |
-| Couronneige Grassy est | Sur la carte | 100 |  |
+| Couronneige, plaine est | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -33,7 +33,7 @@
 | Terres Sauvages 7 (glace) ouest | Sur la carte | 100 |  |
 | Hameau Gelé (Couronneige) | Herbes | 10 |  |
 | Hameau Gelé (Couronneige) | Sur la carte | 100 |  |
-| Couronneige Snowy est | Sur la carte | 100 |  |
+| Couronneige, neige est | Sur la carte | 100 |  |
 | Scifub Chamber (Couronneige) | Sur la carte | 100 |  |
 | Tanoby Key (Couronneige) | Herbes | 5 |  |
 | Tanoby Key (Couronneige) | Sur la carte | 100 |  |

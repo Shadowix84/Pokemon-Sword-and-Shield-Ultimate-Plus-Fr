@@ -43,7 +43,7 @@
 | Surf | 5-7 | Axoloto |
 | Pêche (Canne) | 5-10 | Keunotor 50 %, Embrochet 50 % |
 | Pêche (Super Canne) | 25-30 | Hastacuda 33 %, Torgamord 33 %, Denticrisse 33 % |
-| Pêche (Méga Canne) | 25-30 | Tartard 20 %, Tarpaud 20 %, Bargantua 20 %, Bargantua (Blue Striped) 20 %, Gamblast 20 % |
+| Pêche (Méga Canne) | 25-30 | Tartard 20 %, Tarpaud 20 %, Bargantua 20 %, Bargantua (motif bleu) 20 %, Gamblast 20 % |
 | Visibles sur la carte | 4-6 | Zigzaton de Galar, Minisange, Voltoutou, Goupilou |
 
 ## Terres Sauvages 1 nord-est (Wild Area 1 Northeast)
@@ -124,14 +124,14 @@
 | Visibles sur la carte | 8-10 | Charbi |
 | Pêche (Canne) | 5-10 | Embrochet 50 %, Flingouste 50 % |
 | Pêche (Super Canne) | 20-30 | Qwilfish 33 %, Embrochet 33 %, Venalgue 33 % |
-| Pêche (Méga Canne) | 30-40 | Hastacuda 60 %, Bargantua (Blue Striped) 20 % |
+| Pêche (Méga Canne) | 30-40 | Hastacuda 60 %, Bargantua (motif bleu) 20 % |
 
 ## Route 4
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Route%204/)
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 13-16 | Crèmy 40 %, Pikachu 20 %, Évoli 20 %, Pitrouille (Average) 10 %, Khélocrok 8 %, Rozbouton 2 % |
+| Herbes | 13-16 | Crèmy 40 %, Pikachu 20 %, Évoli 20 %, Pitrouille (taille M) 10 %, Khélocrok 8 %, Rozbouton 2 % |
 | Visibles sur la carte | 7-9 | Miaouss de Galar |
 
 ## Greenbury (Turffield)
@@ -170,7 +170,7 @@
 | Pêche (Super Canne) | 10-15 | Barloche 33 %, Magicarpe 33 %, Stari 33 % |
 | Pêche (Méga Canne) | 30-40 | Sarmuraï 40 %, Crapustule 20 %, Léviator 20 %, Flotoutan 20 % |
 | Échange avec un personnage | 10 | Ouisticram |
-| Légendaire | 70 | Zygarde (Complete) |
+| Légendaire | 70 | Zygarde (Parfaite) |
 | Visibles sur la carte | — | Limonde de Galar |
 
 ## Motorby est (Motostoke East)
@@ -178,7 +178,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 17-20 | Noarfang 20 %, Khélocrok 20 %, Bibichut 10 %, Pitrouille (Average) 10 %, Nodulithe 10 %, Tritonde 10 %, Tygnon 5 %, Kicklee 5 %, Simularbre 4 %, Smogo 4 %, Embrylex 1 %, Draby 1 % |
+| Herbes | 17-20 | Noarfang 20 %, Khélocrok 20 %, Bibichut 10 %, Pitrouille (taille M) 10 %, Nodulithe 10 %, Tritonde 10 %, Tygnon 5 %, Kicklee 5 %, Simularbre 4 %, Smogo 4 %, Embrylex 1 %, Draby 1 % |
 | Échange avec un personnage | 10 | Tortipouss |
 | Légendaire | 50 | Magearna |
 
@@ -196,7 +196,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 28 | Bébécaille 20 %, Chamallot 20 %, Embrylex 10 %, Archéomire 10 %, Tritox 10 %, Mimiqui (Disguised) 10 %, Rapion 5 %, Métamorph 5 %, Cacturne 4 %, Corayon de Galar 4 %, Lixy 1 %, Skelénox 1 % |
+| Herbes | 28 | Bébécaille 20 %, Chamallot 20 %, Embrylex 10 %, Archéomire 10 %, Tritox 10 %, Mimiqui (Déguisée) 10 %, Rapion 5 %, Métamorph 5 %, Cacturne 4 %, Corayon de Galar 4 %, Lixy 1 %, Skelénox 1 % |
 | Visibles sur la carte | — | Embrochet, Poulpaf, Nigosier |
 | Surf | — | Rémoraid 20 %, Mustébouée 20 %, Lanturn 20 %, Krabby 20 %, Wailmer 20 % |
 | Pêche (Canne) | 28-33 | Sinistrail 50 %, Krabboss 50 % |
@@ -245,7 +245,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Achat à un personnage | 48 | Motisma (Heat), Motisma (Mow), Motisma (Fan), Motisma (Wash), Motisma (Frost) |
+| Achat à un personnage | 48 | Motisma (Chaleur), Motisma (Tonte), Motisma (Hélice), Motisma (Lavage), Motisma (Froid) |
 | Légendaire | — | Type:0, Éthernatos, Zeraora |
 
 ## Route 6
@@ -264,14 +264,14 @@
 |---|---|---|
 | Cadeau | 35 | Hexadron |
 | Échange avec un personnage | 10 | Vipélierre, Gruikui |
-| Légendaire | — | Deoxys (Speed), Deoxys (Attack), Méga-Rayquaza, Deoxys (Defense) |
+| Légendaire | — | Deoxys (Vitesse), Deoxys (Attaque), Méga-Rayquaza, Deoxys (Défense) |
 
 ## Forêt de Lumirinth (Glimwood Tangle)
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Glimwood%20Tangle/)
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | — | Ponyta de Galar 20 %, Grimalin 20 %, Théffroi 11 %, Smogogo 10 %, Chapotus 10 %, Mélofée 10 %, Wimessir (Male) 5 %, Wimessir (Male) 5 %, Soporifik 4 %, Spododo 4 %, Nymphali 1 % |
+| Herbes | — | Ponyta de Galar 20 %, Grimalin 20 %, Théffroi 11 %, Smogogo 10 %, Chapotus 10 %, Mélofée 10 %, Wimessir (mâle) 5 %, Wimessir (mâle) 5 %, Soporifik 4 %, Spododo 4 %, Nymphali 1 % |
 | Surf | — | Psykokwak 60 %, Akwakwak 40 % |
 | Pêche (Canne) | — | Magicarpe |
 | Pêche (Super Canne) | — | Poissirène 33 %, Magicarpe 33 %, Ptitard 33 % |
@@ -309,7 +309,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 28-32 | Sonistrelle 20 %, Feuforêve 20 %, Malosse 10 %, Papinox 10 %, Géolithe 10 %, Lougaroc 10 %, Météno (Red Meteor) 8 %, Lougaroc (Midnight) 5 %, Zarbi 5 %, Gaulet 2 % |
+| Herbes | 28-32 | Sonistrelle 20 %, Feuforêve 20 %, Malosse 10 %, Papinox 10 %, Géolithe 10 %, Lougaroc 10 %, Météno (météore rouge) 8 %, Lougaroc (Nocturne) 5 %, Zarbi 5 %, Gaulet 2 % |
 
 ## Terres Sauvages 6 est (Wild Area 6 East)
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Wild%20Area%206%20East/)
@@ -336,8 +336,8 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 37-41 | Roublenard 20 %, Toxizap 20 %, Escargaume 10 %, Corvaillus 10 %, M. Mime 10 %, Carabing 10 %, Morpeko (Full Belly) 5 %, Berserkatt 5 %, Mygavolt 4 %, Mistigrix (Male) 4 %, Solochi 2 % |
-| Visibles sur la carte | — | Goupilou, Morpeko (Full Belly), Miaouss de Galar |
+| Herbes | 37-41 | Roublenard 20 %, Toxizap 20 %, Escargaume 10 %, Corvaillus 10 %, M. Mime 10 %, Carabing 10 %, Morpeko (Rassasié) 5 %, Berserkatt 5 %, Mygavolt 4 %, Mistigrix (mâle) 4 %, Solochi 2 % |
+| Visibles sur la carte | — | Goupilou, Morpeko (Rassasié), Miaouss de Galar |
 
 ## Route 8 (désert) (Route 8 (Desert))
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Route%208%20%28Desert%29/)
@@ -377,9 +377,9 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 40-47 | Octillery 20 %, Krabboss 20 %, Tritosor 10 %, Wattapik 10 %, Nigosier 10 %, Froussardine (Solo) 10 %, Bekipan 5 %, Concombaffe 5 %, Moyade 4 %, Aquali 4 %, Minidraco 1 %, Démanta 1 % |
+| Herbes | 40-47 | Octillery 20 %, Krabboss 20 %, Tritosor 10 %, Wattapik 10 %, Nigosier 10 %, Froussardine (Solitaire) 10 %, Bekipan 5 %, Concombaffe 5 %, Moyade 4 %, Aquali 4 %, Minidraco 1 %, Démanta 1 % |
 | Surf | 30 | Lamantine 20 %, Lokhlass 20 %, Bekipan 20 %, Nigosier 20 %, Wailord 20 % |
-| Visibles sur la carte | 39-41 | Goupilou, Nigosier, Morpeko (Full Belly) |
+| Visibles sur la carte | 39-41 | Goupilou, Nigosier, Morpeko (Rassasié) |
 
 ## Underwater
 [Voir la carte](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/routes/Underwater/)
@@ -393,7 +393,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | 40-46 | Polarhume 20 %, M. Mime de Galar 20 %, Mysdibule 10 %, Oniglali 10 %, Blizzi 10 %, Sorbouboul 10 %, Rhinoféros 5 %, Sorboul 5 %, Darumarond de Galar 4 %, Frissonille 4 %, Wimessir (Male) 1 %, Dolman 1 % |
+| Herbes | 40-46 | Polarhume 20 %, M. Mime de Galar 20 %, Mysdibule 10 %, Oniglali 10 %, Blizzi 10 %, Sorbouboul 10 %, Rhinoféros 5 %, Sorboul 5 %, Darumarond de Galar 4 %, Frissonille 4 %, Wimessir (mâle) 1 %, Dolman 1 % |
 | Visibles sur la carte | 40 | Darumarond de Galar, Frissonille, Blizzi, Duralugon |
 
 ## Caverne Courageous (Route 10) (Courageous Cavern (Route 10))
@@ -437,7 +437,7 @@
 
 | Méthode | Niveau | Pokémon |
 |---|---|---|
-| Herbes | — | Ténéfix 20 %, Zorua 20 %, Diamat 10 %, Desséliande 10 %, Corboss 10 %, Banshitrouye (Average) 10 %, Lugulabre 5 %, Ixon 5 %, Magirêve 4 %, Roublenard 4 %, Pandarbare 1 %, Noctunoir 1 % |
+| Herbes | — | Ténéfix 20 %, Zorua 20 %, Diamat 10 %, Desséliande 10 %, Corboss 10 %, Banshitrouye (taille M) 10 %, Lugulabre 5 %, Ixon 5 %, Magirêve 4 %, Roublenard 4 %, Pandarbare 1 %, Noctunoir 1 % |
 | Visibles sur la carte | 39-41 | Zigzaton de Galar, Corvaillus, Goupilou, Miasmax |
 | Légendaire | 50 | Marshadow |
 

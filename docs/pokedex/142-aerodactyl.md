@@ -23,7 +23,7 @@
 |---|---|---:|---|
 | Tunnel Warm Up (Isolarmure) | Herbes | 5 |  |
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
-| Couronneige Graveyard | Herbes | 5 |  |
+| Cimetière (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

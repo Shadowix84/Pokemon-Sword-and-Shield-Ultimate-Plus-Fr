@@ -53,7 +53,7 @@ jobs:
           LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
         run: |
           set -euo pipefail
-          README="${{ github.server_url }}/${REPO}#vérifier-ta-rom"
+          README="${{ github.server_url }}/${REPO}#empreintes-des-rom"
           if [[ ",$LABELS," == *",suggestion,"* ]]; then
             cat > msg.md <<MSG
           Merci pour ta proposition ! 🙏

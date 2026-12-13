@@ -24,7 +24,7 @@
 | Terres Sauvages 7 (glace) est | Surf | 20 |  |
 | Terres Sauvages 7 (glace) est | Super Canne | 33 |  |
 | Terres Sauvages 7 (glace) ouest | Surf | 20 |  |
-| Couronneige Snowy est | Surf | 100 |  |
+| Couronneige, neige est | Surf | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

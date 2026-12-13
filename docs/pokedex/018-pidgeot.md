@@ -29,7 +29,7 @@
 |---|---|---:|---|
 | Isolarmure 5 | Sur la carte | 100 |  |
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
-| Couronneige Graveyard | Sur la carte | 100 |  |
+| Cimetière (Couronneige) | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

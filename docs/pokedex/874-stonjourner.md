@@ -28,8 +28,8 @@
 | Terres Sauvages 5 (désert) sud | Herbes | 1 |  |
 | Route 10 | Herbes | 1 |  |
 | Tunnel Warm Up (Isolarmure) | Herbes | 1 |  |
-| Couronneige Graveyard | Herbes | 10 |  |
-| Couronneige Grassy est | Herbes | 10 |  |
+| Cimetière (Couronneige) | Herbes | 10 |  |
+| Couronneige, plaine est | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

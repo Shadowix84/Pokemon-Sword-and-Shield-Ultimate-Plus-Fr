@@ -28,7 +28,7 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Isolarmure 4 | Herbes | 4 |  |
-| Tree Base (Couronneige) | Surf | 100 |  |
+| Pied de l’arbre (Couronneige) | Surf | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

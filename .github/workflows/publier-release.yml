@@ -85,7 +85,7 @@ jobs:
           done
           # Badge « patch » : adresse fixe qui contient le numéro de version (pas de cache périmé)
           if grep -q 'img.shields.io/badge/patch-' README.md; then
-            sed -i -E "s#img.shields.io/badge/patch-[^-]+-#img.shields.io/badge/patch-${VERSION}-#" README.md
+            sed -i -E "s#img.shields.io/badge/patch-[^-]+-[A-Za-z0-9]+#img.shields.io/badge/patch-${VERSION}-2ea44f#" README.md
             [[ " ${COPIES[*]} " == *" README.md "* ]] || COPIES+=("README.md")
           fi
           if [ ${#COPIES[@]} -gt 0 ] && [ -n "$(git status --porcelain -- "${COPIES[@]}")" ]; then

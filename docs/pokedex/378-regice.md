@@ -21,7 +21,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Resting Spot Entrance (Couronneige) | Légendaire | 100 | Apporter une Glace Éternelle à la porte du temple. |
+| Entrée de l’aire de repos (Couronneige) | Légendaire | 100 | Apporter une Glace Éternelle à la porte du temple. |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

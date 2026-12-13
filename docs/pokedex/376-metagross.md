@@ -28,7 +28,7 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
-| Couronneige Snowy est | Herbes | 20 |  |
+| Couronneige, neige est | Herbes | 20 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

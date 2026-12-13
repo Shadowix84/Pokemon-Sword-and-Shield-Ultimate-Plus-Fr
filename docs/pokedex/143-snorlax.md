@@ -43,7 +43,7 @@
 | Isle of Armor 6 | Antre de Raid | 2 | Forme Gigamax |
 | Isle of Armor 7 | Antre de Raid | 2 | Forme Gigamax |
 | Hameau Gelé (Couronneige) | Herbes | 5 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 20 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 20 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -39,7 +39,7 @@
 | Isle of Armor 5 | Antre de Raid | 2 | Forme Gigamax |
 | Isle of Armor 6 | Antre de Raid | 2 | Forme Gigamax |
 | Isle of Armor 7 | Antre de Raid | 2 | Forme Gigamax |
-| Couronneige Graveyard | Sur la carte | 100 |  |
+| Cimetière (Couronneige) | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

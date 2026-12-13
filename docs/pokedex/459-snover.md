@@ -34,7 +34,7 @@
 | Route 8 (neige) | Sur la carte | 100 |  |
 | Route 10 | Herbes | 10 |  |
 | Route 10 | Sur la carte | 100 |  |
-| Couronneige Snowy est | Sur la carte | 100 |  |
+| Couronneige, neige est | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

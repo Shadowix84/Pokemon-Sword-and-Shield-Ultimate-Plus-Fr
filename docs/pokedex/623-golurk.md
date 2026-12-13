@@ -28,7 +28,7 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Terres Sauvages 6 ouest | Herbes | 4 |  |
-| Tree Base (Couronneige) | Herbes | 10 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

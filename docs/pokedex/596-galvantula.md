@@ -28,8 +28,8 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Route 7 | Herbes | 4 |  |
-| Couronneige Grassy est | Herbes | 1 |  |
-| Tree Base (Couronneige) | Herbes | 5 |  |
+| Couronneige, plaine est | Herbes | 1 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

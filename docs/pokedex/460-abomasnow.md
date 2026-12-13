@@ -29,7 +29,7 @@
 |---|---|---:|---|
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
 | Hameau Gelé (Couronneige) | Herbes | 1 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 20 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 20 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

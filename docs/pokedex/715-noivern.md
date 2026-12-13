@@ -27,7 +27,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Tree Base (Couronneige) | Herbes | 20 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 20 |  |
 | Scifub Chamber (Couronneige) | Herbes | 25 |  |
 | Tanoby Key (Couronneige) | Herbes | 1 |  |
 

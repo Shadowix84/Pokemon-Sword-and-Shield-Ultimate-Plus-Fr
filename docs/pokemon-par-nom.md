@@ -5,19 +5,19 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | Pokémon | Zones |
 |---|---|
 | [Abo](pokedex/023-ekans.md) | Terres Sauvages 1 nord-ouest |
-| [Absol](pokedex/359-absol.md) | Terres Sauvages 7 (glace) ouest, Couronneige Snowy est, Resting Spot Entrance (Couronneige) |
-| [Aéroptéryx](pokedex/567-archeops.md) | Grotte Brawlers (Isolarmure), Tunnel Warm Up (Isolarmure), Couronneige Grassy est |
+| [Absol](pokedex/359-absol.md) | Terres Sauvages 7 (glace) ouest, Couronneige, neige est, Entrée de l’aire de repos (Couronneige) |
+| [Aéroptéryx](pokedex/567-archeops.md) | Grotte Brawlers (Isolarmure), Tunnel Warm Up (Isolarmure), Couronneige, plaine est |
 | [Aflamanoir](pokedex/631-heatmor.md) | Route 6, Isolarmure 8 |
 | [Airmure](pokedex/227-skarmory.md) | Isolarmure 3 |
 | [Akwakwak](pokedex/055-golduck.md) | Forêt de Lumirinth, Isolarmure 1 |
-| [Altaria](pokedex/334-altaria.md) | Terres Sauvages 9 (dragon), Hameau Gelé (Couronneige), Couronneige Grassy est |
-| Ama-Ama | Couronneige Grassy est |
+| [Altaria](pokedex/334-altaria.md) | Terres Sauvages 9 (dragon), Hameau Gelé (Couronneige), Couronneige, plaine est |
+| Ama-Ama | Couronneige, plaine est |
 | [Amagara](pokedex/698-amaura.md) | Route 6 |
 | [Amonistar](pokedex/139-omastar.md) | Tunnel Warm Up (Isolarmure) |
 | [Amonita](pokedex/138-omanyte.md) | Route 6 |
 | [Amphinobi](pokedex/658-greninja.md) | Terres Sauvages 9 (dragon) |
 | [Anchwatt](pokedex/602-tynamo.md) | Terres Sauvages 4 est |
-| [Angoliath](pokedex/861-grimmsnarl.md) | Couronneige Snowy est |
+| [Angoliath](pokedex/861-grimmsnarl.md) | Couronneige, neige est |
 | [Anorith](pokedex/347-anorith.md) | Route 6 |
 | [Apireine](pokedex/416-vespiquen.md) | Terres Sauvages 1 nord-est, Terres Sauvages 3 sud, Terres Sauvages 6 est |
 | [Apitrini](pokedex/415-combee.md) | Terres Sauvages 1 nord-est, Terres Sauvages 1 sud-est |
@@ -26,14 +26,14 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Arbok](pokedex/024-arbok.md) | Caverne Courageous (Route 10), Caverne Courageous (Isolarmure) |
 | [Arceus](pokedex/493-arceus.md) | Dynamax Adventure (Couronneige) |
 | [Archéduc](pokedex/724-decidueye.md) | Dynamax Adventure (Couronneige) |
-| [Archéodong](pokedex/437-bronzong.md) | Route 8 (désert), Couronneige Grassy est, Couronneige Graveyard, Tree Base (Couronneige) |
+| [Archéodong](pokedex/437-bronzong.md) | Route 8 (désert), Couronneige, plaine est, Cimetière (Couronneige), Pied de l’arbre (Couronneige) |
 | [Archéomire](pokedex/436-bronzor.md) | Terres Sauvages 3 (volcan), Terres Sauvages 3 nord |
 | [Arcko](pokedex/252-treecko.md) | Terres Sauvages 1 nord-est |
 | [Argouste](pokedex/735-gumshoos.md) | Isolarmure 9 |
 | [Arkéapti](pokedex/566-archen.md) | Route 6 |
 | [Armaldo](pokedex/348-armaldo.md) | Liptoo Chamber (Couronneige), Tanoby Key (Couronneige) |
 | [Artikodin](pokedex/144-articuno.md) | Dynamax Adventure (Couronneige) |
-| [Artikodin de Galar](pokedex/144-articuno-galarian.md) | Couronneige Snowy est |
+| [Artikodin de Galar](pokedex/144-articuno-galarian.md) | Couronneige, neige est |
 | [Astronelle](pokedex/826-orbeetle.md) | Zone Slumbering |
 | [Avaltout](pokedex/317-swalot.md) | Isolarmure 4 |
 | [Axoloto](pokedex/194-wooper.md) | Route 2, Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest |
@@ -41,11 +41,11 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Bacabouh](pokedex/769-sandygast.md) | Terres Sauvages 6 est |
 | [Baggiguane](pokedex/559-scraggy.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 4 ouest |
 | [Balbuto](pokedex/343-baltoy.md) | Terres Sauvages 5 (désert) sud |
-| [Bamboiselle](pokedex/797-celesteela.md) | Couronneige Graveyard |
-| Banshitrouye (Average) | Terres Sauvages 8 (spectrale) |
+| [Bamboiselle](pokedex/797-celesteela.md) | Cimetière (Couronneige) |
+| Banshitrouye (taille M) | Terres Sauvages 8 (spectrale) |
 | [Barbicha](pokedex/340-whiscash.md) | Terres Sauvages 4 est |
 | [Bargantua](pokedex/550-basculin.md) | Route 2, Isolarmure 10 |
-| [Bargantua (Blue Striped)](pokedex/550-basculin.md) | Route 2, Mine de Galar 1 |
+| [Bargantua (motif bleu)](pokedex/550-basculin.md) | Route 2, Mine de Galar 1 |
 | [Barloche](pokedex/339-barboach.md) | Mine de Galar 2, Terres Sauvages 4 est |
 | [Barpau](pokedex/349-feebas.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest, Mine de Galar 2, Terres Sauvages 3 nord |
 | [Bastiodon](pokedex/411-bastiodon.md) | Grotte Brawlers (Isolarmure) |
@@ -54,14 +54,14 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Bazoucan](pokedex/733-toucannon.md) | Terres Sauvages 6 est |
 | [Bekaglaçon](pokedex/875-eiscue.md) | Terres Sauvages 7 (glace) est |
 | [Bekipan](pokedex/279-pelipper.md) | Terres Sauvages 6 est, Route 9, Isolarmure 1, Isolarmure 2, Isolarmure 5, Isolarmure 9 |
-| [Beldeneige](pokedex/873-frosmoth.md) | Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige Snowy est |
+| [Beldeneige](pokedex/873-frosmoth.md) | Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige, neige est |
 | [Berserkatt](pokedex/863-perrserker.md) | Route 7 |
 | [Bébécaille](pokedex/782-jangmo-o.md) | Terres Sauvages 3 nord |
-| [Bétochef](pokedex/534-conkeldurr.md) | Couronneige Graveyard |
+| [Bétochef](pokedex/534-conkeldurr.md) | Cimetière (Couronneige) |
 | [Bibichut](pokedex/856-hatenna.md) | Motorby est |
-| [Blizzaroi](pokedex/460-abomasnow.md) | Hameau Gelé (Couronneige), Resting Spot Entrance (Couronneige) |
-| [Blizzeval](pokedex/896-glastrier.md) | Resting Spot (Couronneige) |
-| [Blizzi](pokedex/459-snover.md) | Route 8 (neige), Route 10, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Couronneige Snowy est |
+| [Blizzaroi](pokedex/460-abomasnow.md) | Hameau Gelé (Couronneige), Entrée de l’aire de repos (Couronneige) |
+| [Blizzeval](pokedex/896-glastrier.md) | Aire de repos (Couronneige) |
+| [Blizzi](pokedex/459-snover.md) | Route 8 (neige), Route 10, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Couronneige, neige est |
 | [Boréas](pokedex/641-tornadus.md) | Dynamax Adventure (Couronneige) |
 | [Boumata](pokedex/776-turtonator.md) | Terres Sauvages 3 sud, Terres Sauvages 9 (dragon) |
 | [Bourrinos](pokedex/750-mudsdale.md) | Terres Sauvages 3 sud, Terres Sauvages 5 (désert) nord, Isolarmure désert |
@@ -69,14 +69,14 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Branette](pokedex/354-banette.md) | Terres Sauvages 6 ouest |
 | [Brindibou](pokedex/722-rowlet.md) | Corrifey |
 | [Brutalibré](pokedex/701-hawlucha.md) | Terres Sauvages 4 est, Route 6 |
-| [Bruyverne](pokedex/715-noivern.md) | Scifub Chamber (Couronneige), Tree Base (Couronneige), Tanoby Key (Couronneige) |
+| [Bruyverne](pokedex/715-noivern.md) | Scifub Chamber (Couronneige), Pied de l’arbre (Couronneige), Tanoby Key (Couronneige) |
 | [Bulbizarre](pokedex/001-bulbasaur.md) | Isolarmure Dojo |
 | [Cabriolaine](pokedex/672-skiddo.md) | Terres Sauvages 1 sud-ouest |
 | [Cacturne](pokedex/332-cacturne.md) | Terres Sauvages 3 nord |
-| [Cadoizo](pokedex/225-delibird.md) | Route 8 (neige), Terres Sauvages 7 (glace) est, Couronneige Snowy est |
+| [Cadoizo](pokedex/225-delibird.md) | Route 8 (neige), Terres Sauvages 7 (glace) est, Couronneige, neige est |
 | [Canarticho](pokedex/083-farfetchd.md) | Terres Sauvages 6 est, Isolarmure 6 |
 | [Canarticho de Galar](pokedex/083-farfetchd-galarian.md) | Route 5, Terres Sauvages 3 ouest, Isolarmure 5 |
-| [Cancrelove](pokedex/795-pheromosa.md) | Couronneige Graveyard |
+| [Cancrelove](pokedex/795-pheromosa.md) | Cimetière (Couronneige) |
 | [Caninos](pokedex/058-growlithe.md) | Terres Sauvages 2 (ours) |
 | [Capumain](pokedex/190-aipom.md) | Isolarmure 2 |
 | [Carabing](pokedex/588-karrablast.md) | Terres Sauvages 3 ouest, Route 7 |
@@ -85,8 +85,8 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Caratroc](pokedex/213-shuckle.md) | Terres Sauvages 1 sud-est, Mine de Galar 2 |
 | [Carchacrok](pokedex/445-garchomp.md) | Scifub Chamber (Couronneige) |
 | [Carvanha](pokedex/318-carvanha.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest, Terres Sauvages 4 est |
-| [Castorno](pokedex/400-bibarel.md) | Isolarmure 4, Tree Base (Couronneige) |
-| [Câblifère](pokedex/796-xurkitree.md) | Couronneige Graveyard |
+| [Castorno](pokedex/400-bibarel.md) | Isolarmure 4, Pied de l’arbre (Couronneige) |
+| [Câblifère](pokedex/796-xurkitree.md) | Cimetière (Couronneige) |
 | [Celebi](pokedex/251-celebi.md) | Dynamax Adventure (Couronneige) |
 | [Cerfrousse](pokedex/234-stantler.md) | Isolarmure 3 |
 | [Ceribou](pokedex/420-cherubi.md) | Route 3 |
@@ -120,9 +120,9 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Corayon](pokedex/222-corsola.md) | Isolarmure 2 |
 | [Corayon de Galar](pokedex/222-corsola-galarian.md) | Terres Sauvages 3 nord, Terres Sauvages 7 (glace) ouest |
 | [Corboss](pokedex/430-honchkrow.md) | Terres Sauvages 8 (spectrale) |
-| [Corvaillus](pokedex/823-corviknight.md) | Route 7, Terres Sauvages 8 (spectrale), Zone Slumbering, Couronneige Graveyard |
-| [Cosmog](pokedex/789-cosmog.md) | Couronneige Grassy est |
-| [Cosmovum](pokedex/790-cosmoem.md) | Couronneige Graveyard |
+| [Corvaillus](pokedex/823-corviknight.md) | Route 7, Terres Sauvages 8 (spectrale), Zone Slumbering, Cimetière (Couronneige) |
+| [Cosmog](pokedex/789-cosmog.md) | Couronneige, plaine est |
+| [Cosmovum](pokedex/790-cosmoem.md) | Cimetière (Couronneige) |
 | [Couafarel](pokedex/676-furfrou.md) | Isolarmure 8 |
 | [Coupenotte](pokedex/610-axew.md) | Route 6, Route 8 grotte |
 | [Coxyclaque](pokedex/166-ledian.md) | Isolarmure 2 |
@@ -142,16 +142,16 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Dardargnan](pokedex/015-beedrill.md) | Terres Sauvages 2 (ours) |
 | [Darkrai](pokedex/491-darkrai.md) | Route 8 (neige) |
 | [Darumacho](pokedex/555-darmanitan.md) | Isolarmure 7 |
-| [Darumacho de Galar](pokedex/555-darmanitan-galarian.md) | Couronneige Snowy est |
-| [Darumarond de Galar](pokedex/554-darumaka-galarian.md) | Route 8 (neige), Route 10, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige Snowy est |
+| [Darumacho de Galar](pokedex/555-darmanitan-galarian.md) | Couronneige, neige est |
+| [Darumarond de Galar](pokedex/554-darumaka-galarian.md) | Route 8 (neige), Route 10, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige, neige est |
 | [Debugant](pokedex/236-tyrogue.md) | Terres Sauvages 2 (ours) |
 | [Dedenne](pokedex/702-dedenne.md) | Terres Sauvages 1 nord-ouest |
 | [Delcatty](pokedex/301-delcatty.md) | Isolarmure 3 |
 | [Denticrisse](pokedex/779-bruxish.md) | Route 2, Isolarmure 7 |
 | [Deoxys](pokedex/386-deoxys.md) | Dynamax Adventure (Couronneige) |
-| [Deoxys (Attack)](pokedex/386-deoxys.md) | Old Chister |
-| [Deoxys (Defense)](pokedex/386-deoxys.md) | Old Chister |
-| [Deoxys (Speed)](pokedex/386-deoxys.md) | Old Chister |
+| [Deoxys (Attaque)](pokedex/386-deoxys.md) | Old Chister |
+| [Deoxys (Défense)](pokedex/386-deoxys.md) | Old Chister |
+| [Deoxys (Vitesse)](pokedex/386-deoxys.md) | Old Chister |
 | [Desséliande](pokedex/709-trevenant.md) | Terres Sauvages 8 (spectrale), Hameau Gelé (Couronneige) |
 | [Déflaisan](pokedex/521-unfezant.md) | Isolarmure 7 |
 | [Démanta](pokedex/226-mantine.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest, Terres Sauvages 6 est, Route 9, Terres Sauvages 9 (dragon) |
@@ -160,29 +160,29 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Diamat](pokedex/634-zweilous.md) | Terres Sauvages 8 (spectrale) |
 | [Diancie](pokedex/719-diancie.md) | Caverne Courageous (Isolarmure) |
 | [Dimoclès](pokedex/680-doublade.md) | Terres Sauvages 4 ouest, Caverne Courageous (Route 10) |
-| [Dimoret](pokedex/461-weavile.md) | Terres Sauvages 7 (glace) est, Hameau Gelé (Couronneige), Resting Spot Entrance (Couronneige) |
+| [Dimoret](pokedex/461-weavile.md) | Terres Sauvages 7 (glace) est, Hameau Gelé (Couronneige), Entrée de l’aire de repos (Couronneige) |
 | [Dinoclier](pokedex/410-shieldon.md) | Route 6 |
 | [Dodoala](pokedex/775-komala.md) | Isolarmure 9 |
 | [Doduo](pokedex/084-doduo.md) | Terres Sauvages 1 sud-ouest |
-| [Dolman](pokedex/874-stonjourner.md) | Terres Sauvages 5 (désert) sud, Route 10, Terres Sauvages 7 (glace) ouest, Tunnel Warm Up (Isolarmure), Couronneige Grassy est, Couronneige Graveyard |
+| [Dolman](pokedex/874-stonjourner.md) | Terres Sauvages 5 (désert) sud, Route 10, Terres Sauvages 7 (glace) ouest, Tunnel Warm Up (Isolarmure), Couronneige, plaine est, Cimetière (Couronneige) |
 | [Donphan](pokedex/232-donphan.md) | Terres Sauvages 5 (désert) nord |
 | [Draby](pokedex/371-bagon.md) | Motorby est |
 | [Drackhaus](pokedex/372-shelgon.md) | Terres Sauvages 9 (dragon) |
 | [Draco](pokedex/148-dragonair.md) | Terres Sauvages 6 est |
 | [Dracolosse](pokedex/149-dragonite.md) | Terres Sauvages 9 (dragon) |
-| [Dragmara](pokedex/699-aurorus.md) | Hameau Gelé (Couronneige), Couronneige Snowy est, Resting Spot Entrance (Couronneige) |
+| [Dragmara](pokedex/699-aurorus.md) | Hameau Gelé (Couronneige), Couronneige, neige est, Entrée de l’aire de repos (Couronneige) |
 | [Draïeul](pokedex/780-drampa.md) | Terres Sauvages 9 (dragon) |
-| [Drakkarmin](pokedex/621-druddigon.md) | Terres Sauvages 9 (dragon), Couronneige Snowy est, Scifub Chamber (Couronneige), Tree Base (Couronneige) |
+| [Drakkarmin](pokedex/621-druddigon.md) | Terres Sauvages 9 (dragon), Couronneige, neige est, Scifub Chamber (Couronneige), Pied de l’arbre (Couronneige) |
 | [Drattak](pokedex/373-salamence.md) | Scifub Chamber (Couronneige) |
 | [Dunaconda](pokedex/844-sandaconda.md) | Terres Sauvages 5 (désert) sud, Route 8 (désert) |
 | [Dunaja](pokedex/843-silicobra.md) | Route 6, Terres Sauvages 5 (désert) nord, Terres Sauvages 5 (désert) sud, Isolarmure désert |
-| [Duralugon](pokedex/884-duraludon.md) | Terres Sauvages 6 est, Terres Sauvages 6 ouest, Route 10, Isolarmure 7, Isolarmure 8, Couronneige Grassy est |
+| [Duralugon](pokedex/884-duraludon.md) | Terres Sauvages 6 est, Terres Sauvages 6 ouest, Route 10, Isolarmure 7, Isolarmure 8, Couronneige, plaine est |
 | [Dynavolt](pokedex/309-electrike.md) | Terres Sauvages 1 sud-est |
 | [Embrochet](pokedex/846-arrokuda.md) | Route 2, Motorby, Mine de Galar 1, Terres Sauvages 3 nord |
 | [Embrylex](pokedex/246-larvitar.md) | Motorby est, Terres Sauvages 3 nord |
 | [Emolga](pokedex/587-emolga.md) | Terres Sauvages 4 ouest |
 | [Empiflor](pokedex/071-victreebel.md) | Isolarmure 6 |
-| [Engloutyran](pokedex/799-guzzlord.md) | Couronneige Graveyard |
+| [Engloutyran](pokedex/799-guzzlord.md) | Cimetière (Couronneige) |
 | [Entei](pokedex/244-entei.md) | Dynamax Adventure (Couronneige) |
 | [Escargaume](pokedex/616-shelmet.md) | Terres Sauvages 3 ouest, Route 7 |
 | [Excelangue](pokedex/108-lickitung.md) | Isolarmure 1 |
@@ -193,12 +193,12 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Électhor](pokedex/145-zapdos.md) | Dynamax Adventure (Couronneige) |
 | [Électhor de Galar](pokedex/145-zapdos-galarian.md) | Terres Sauvages 4 ouest |
 | [Électrode](pokedex/101-electrode.md) | Isolarmure 1 |
-| [Élekable](pokedex/466-electivire.md) | Couronneige Grassy est, Tree Base (Couronneige) |
+| [Élekable](pokedex/466-electivire.md) | Couronneige, plaine est, Pied de l’arbre (Couronneige) |
 | [Élekid](pokedex/239-elekid.md) | Terres Sauvages 1 sud-est |
 | [Éoko](pokedex/358-chimecho.md) | Isolarmure 4 |
 | [Éthernatos](pokedex/890-eternatus.md) | Kickenham |
 | [Étourvol](pokedex/397-staravia.md) | Terres Sauvages 3 ouest, Terres Sauvages 4 est |
-| [Évoli](pokedex/133-eevee.md) | Terres Sauvages 1 sud-est, Terres Sauvages 1 sud-ouest, Route 4, Couronneige Graveyard |
+| [Évoli](pokedex/133-eevee.md) | Terres Sauvages 1 sud-est, Terres Sauvages 1 sud-ouest, Route 4, Cimetière (Couronneige) |
 | [Fantominus](pokedex/092-gastly.md) | Terres Sauvages 1 sud-ouest |
 | [Fantyrm](pokedex/885-dreepy.md) | Terres Sauvages 3 ouest, Terres Sauvages 4 ouest, Isolarmure 3, Isolarmure 4 |
 | [Farfaduvet](pokedex/547-whimsicott.md) | Isolarmure 7 |
@@ -222,7 +222,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Fragilady](pokedex/549-lilligant.md) | Isolarmure 7 |
 | [Frison](pokedex/626-bouffalant.md) | Terres Sauvages 3 ouest, Terres Sauvages 6 est |
 | [Frissonille](pokedex/872-snom.md) | Route 8 (neige), Route 10 |
-| Froussardine (Solo) | Route 9, Isolarmure 9 |
+| Froussardine (Solitaire) | Route 9, Isolarmure 9 |
 | [Fulguris](pokedex/642-thundurus.md) | Dynamax Adventure (Couronneige) |
 | [Funécire](pokedex/607-litwick.md) | Route 8 grotte |
 | [Furaiglon](pokedex/627-rufflet.md) | Terres Sauvages 4 est |
@@ -239,12 +239,12 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Gigalithe](pokedex/526-gigalith.md) | Terres Sauvages 9 (dragon), Grotte Brawlers (Isolarmure) |
 | [Girafarig](pokedex/203-girafarig.md) | Terres Sauvages 1 sud-ouest |
 | [Giratina](pokedex/487-giratina.md) | Dynamax Adventure (Couronneige) |
-| [Givrali](pokedex/471-glaceon.md) | Resting Spot Entrance (Couronneige) |
+| [Givrali](pokedex/471-glaceon.md) | Entrée de l’aire de repos (Couronneige) |
 | [Gobou](pokedex/258-mudkip.md) | Route 5 |
 | [Goélise](pokedex/278-wingull.md) | Terres Sauvages 1 nord-est |
 | [Goinfrex](pokedex/446-munchlax.md) | Terres Sauvages 1 nord-est |
-| [Golemastoc](pokedex/623-golurk.md) | Terres Sauvages 6 ouest, Tree Base (Couronneige) |
-| [Goupilou](pokedex/827-nickit.md) | Route 1, Route 2, Route 7, Route 9, Terres Sauvages 8 (spectrale), Isolarmure 2, Isolarmure 9, Couronneige Graveyard |
+| [Golemastoc](pokedex/623-golurk.md) | Terres Sauvages 6 ouest, Pied de l’arbre (Couronneige) |
+| [Goupilou](pokedex/827-nickit.md) | Route 1, Route 2, Route 7, Route 9, Terres Sauvages 8 (spectrale), Isolarmure 2, Isolarmure 9, Cimetière (Couronneige) |
 | [Goupix](pokedex/037-vulpix.md) | Terres Sauvages 4 est |
 | [Goupix d’Alola](pokedex/037-vulpix-alolan.md) | Skifford |
 | [Gouroutan](pokedex/765-oranguru.md) | Terres Sauvages 3 ouest |
@@ -260,14 +260,14 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Grindur](pokedex/597-ferroseed.md) | Caverne Courageous (Isolarmure) |
 | [Grolem](pokedex/076-golem.md) | Tunnel Warm Up (Isolarmure) |
 | [Groret](pokedex/326-grumpig.md) | Isolarmure 4 |
-| [Grotadmorv](pokedex/089-muk.md) | Couronneige Grassy est |
+| [Grotadmorv](pokedex/089-muk.md) | Couronneige, plaine est |
 | [Groudon](pokedex/383-groudon.md) | Terres Sauvages 3 (volcan) |
 | [Gruikui](pokedex/498-tepig.md) | Old Chister |
 | [Guérilande](pokedex/764-comfey.md) | Isolarmure 9 |
 | [Hariyama](pokedex/297-hariyama.md) | Isolarmure 3 |
 | [Hastacuda](pokedex/847-barraskewda.md) | Route 2, Mine de Galar 1, Terres Sauvages 6 est, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest |
 | [Heatran](pokedex/485-heatran.md) | Dynamax Adventure (Couronneige) |
-| [Hexadron](pokedex/870-falinks.md) | Old Chister, Route 8 (désert), Route 8 grotte, Isolarmure 7, Isolarmure 8, Couronneige Graveyard |
+| [Hexadron](pokedex/870-falinks.md) | Old Chister, Route 8 (désert), Route 8 grotte, Isolarmure 7, Isolarmure 8, Cimetière (Couronneige) |
 | [Héliatronc](pokedex/192-sunflora.md) | Isolarmure 2 |
 | [Hélionceau](pokedex/667-litleo.md) | Terres Sauvages 3 sud |
 | [Héricendre](pokedex/155-cyndaquil.md) | Route 2 |
@@ -284,7 +284,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Hypotrempe](pokedex/116-horsea.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest |
 | [Insécateur](pokedex/123-scyther.md) | Terres Sauvages 4 est |
 | [Insolourdo](pokedex/206-dunsparce.md) | Isolarmure 2 |
-| [Ixon](pokedex/862-obstagoon.md) | Terres Sauvages 8 (spectrale), Couronneige Graveyard |
+| [Ixon](pokedex/862-obstagoon.md) | Terres Sauvages 8 (spectrale), Cimetière (Couronneige) |
 | [Jirachi](pokedex/385-jirachi.md) | Isolarmure 9 |
 | [Joliflor](pokedex/182-bellossom.md) | Terres Sauvages 6 est |
 | [Judokrak](pokedex/538-throh.md) | Terres Sauvages 4 est, Route 8 (neige), Caverne Courageous (Route 10) |
@@ -294,9 +294,9 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Kaiminus](pokedex/158-totodile.md) | Terres Sauvages 1 sud-ouest |
 | [Kaimorse](pokedex/365-walrein.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest |
 | [Kangourex](pokedex/115-kangaskhan.md) | Terres Sauvages 6 ouest, Isolarmure 6 |
-| [Kaorine](pokedex/344-claydol.md) | Terres Sauvages 5 (désert) nord, Couronneige Grassy est, Tree Base (Couronneige) |
+| [Kaorine](pokedex/344-claydol.md) | Terres Sauvages 5 (désert) nord, Couronneige, plaine est, Pied de l’arbre (Couronneige) |
 | [Karaclée](pokedex/539-sawk.md) | Terres Sauvages 4 est, Route 8 (neige) |
-| [Katagami](pokedex/798-kartana.md) | Couronneige Graveyard |
+| [Katagami](pokedex/798-kartana.md) | Cimetière (Couronneige) |
 | [Kecleon](pokedex/352-kecleon.md) | Terres Sauvages 1 sud-est |
 | [Keldeo](pokedex/647-keldeo.md) | Dynamax Adventure (Couronneige) |
 | [Keunotor](pokedex/399-bidoof.md) | Route 2 |
@@ -315,7 +315,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Lakmécygne](pokedex/581-swanna.md) | Isolarmure 7 |
 | [Lamantine](pokedex/087-dewgong.md) | Route 9 |
 | [Lampignon](pokedex/756-shiinotic.md) | Isolarmure 9 |
-| [Lanssorien](pokedex/887-dragapult.md) | Tree Base (Couronneige) |
+| [Lanssorien](pokedex/887-dragapult.md) | Pied de l’arbre (Couronneige) |
 | [Lanturn](pokedex/171-lanturn.md) | Terres Sauvages 3 nord, Terres Sauvages 6 est |
 | [Laporeille](pokedex/427-buneary.md) | Terres Sauvages 1 nord-est |
 | [Larméléon](pokedex/816-sobble.md) | Paddoxton, Brasswick |
@@ -331,34 +331,34 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Limonde](pokedex/618-stunfisk.md) | Isolarmure 8 |
 | [Limonde de Galar](pokedex/618-stunfisk-galarian.md) | Mine de Galar 2, Terres Sauvages 3 (volcan), Zone Slumbering, Grotte Brawlers (Isolarmure), Tunnel Warm Up (Isolarmure), Scifub Chamber (Couronneige), Tanoby Key (Couronneige) |
 | [Linéon](pokedex/264-linoone.md) | Isolarmure 3 |
-| [Lippoutou](pokedex/124-jynx.md) | Ludester, Terres Sauvages 7 (glace) est, Hameau Gelé (Couronneige), Resting Spot Entrance (Couronneige) |
+| [Lippoutou](pokedex/124-jynx.md) | Ludester, Terres Sauvages 7 (glace) est, Hameau Gelé (Couronneige), Entrée de l’aire de repos (Couronneige) |
 | [Lixy](pokedex/403-shinx.md) | Route 3, Terres Sauvages 3 nord |
 | [Lokhlass](pokedex/131-lapras.md) | Route 9, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest |
 | [Lombre](pokedex/271-lombre.md) | Route 5 |
 | [Lougaroc](pokedex/745-lycanroc.md) | Terres Sauvages 6 (Rixy Chamber), Tunnel Warm Up (Isolarmure) |
-| [Lougaroc (Midnight)](pokedex/745-lycanroc.md) | Terres Sauvages 6 (Rixy Chamber) |
+| [Lougaroc (Nocturne)](pokedex/745-lycanroc.md) | Terres Sauvages 6 (Rixy Chamber) |
 | [Lovdisc](pokedex/370-luvdisc.md) | Isolarmure 4 |
 | [Lucario](pokedex/448-lucario.md) | Tanoby Key (Couronneige) |
 | [Lugia](pokedex/249-lugia.md) | Dynamax Adventure (Couronneige) |
-| [Lugulabre](pokedex/609-chandelure.md) | Terres Sauvages 8 (spectrale), Couronneige Graveyard |
+| [Lugulabre](pokedex/609-chandelure.md) | Terres Sauvages 8 (spectrale), Cimetière (Couronneige) |
 | [Luminéon](pokedex/457-lumineon.md) | Isolarmure 2 |
 | [Lumivole](pokedex/314-illumise.md) | Isolarmure 4 |
 | [Lunala](pokedex/792-lunala.md) | Dynamax Adventure (Couronneige) |
-| [M. Glaquette](pokedex/866-mr-rime.md) | Resting Spot Entrance (Couronneige) |
+| [M. Glaquette](pokedex/866-mr-rime.md) | Entrée de l’aire de repos (Couronneige) |
 | [M. Mime](pokedex/122-mr-mime.md) | Route 7 |
-| [M. Mime de Galar](pokedex/122-mr-mime-galarian.md) | Route 10, Hameau Gelé (Couronneige), Resting Spot Entrance (Couronneige) |
+| [M. Mime de Galar](pokedex/122-mr-mime-galarian.md) | Route 10, Hameau Gelé (Couronneige), Entrée de l’aire de repos (Couronneige) |
 | [Machoc](pokedex/066-machop.md) | Route 3, Mine de Galar 1, Terres Sauvages 3 sud, Caverne Courageous (Route 10) |
 | [Machopeur](pokedex/067-machoke.md) | Caverne Courageous (Isolarmure) |
-| [Maganon](pokedex/467-magmortar.md) | Couronneige Grassy est |
+| [Maganon](pokedex/467-magmortar.md) | Couronneige, plaine est |
 | [Magearna](pokedex/801-magearna.md) | Motorby est |
 | [Magicarpe](pokedex/129-magikarp.md) | Terres Sauvages 1 nord-ouest, Mine de Galar 2, Terres Sauvages 3 nord, Forêt de Lumirinth |
 | [Magirêve](pokedex/429-mismagius.md) | Terres Sauvages 8 (spectrale) |
 | [Magmar](pokedex/126-magmar.md) | Terres Sauvages 3 ouest |
 | [Magnéton](pokedex/082-magneton.md) | Terres Sauvages 4 ouest, Isolarmure 6 |
 | [Malamandre](pokedex/758-salazzle.md) | Terres Sauvages 9 (dragon) |
-| [Malosse](pokedex/228-houndour.md) | Terres Sauvages 3 (volcan), Terres Sauvages 3 sud, Terres Sauvages 3 ouest, Terres Sauvages 6 (Rixy Chamber), Isolarmure 7, Couronneige Grassy est |
+| [Malosse](pokedex/228-houndour.md) | Terres Sauvages 3 (volcan), Terres Sauvages 3 sud, Terres Sauvages 3 ouest, Terres Sauvages 6 (Rixy Chamber), Isolarmure 7, Couronneige, plaine est |
 | [Mamanbo](pokedex/594-alomomola.md) | Isolarmure 7 |
-| [Mammochon](pokedex/473-mamoswine.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige Snowy est, Scifub Chamber (Couronneige), Tanoby Key (Couronneige) |
+| [Mammochon](pokedex/473-mamoswine.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Hameau Gelé (Couronneige), Couronneige, neige est, Scifub Chamber (Couronneige), Tanoby Key (Couronneige) |
 | [Manaphy](pokedex/490-manaphy.md) | Underwater |
 | [Mangriff](pokedex/335-zangoose.md) | Terres Sauvages 3 sud |
 | [Manternel](pokedex/542-leavanny.md) | Isolarmure 6 |
@@ -417,39 +417,39 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | Méga-Tortank | Dynamax Adventure (Couronneige) |
 | Méga-Tyranocif | Dynamax Adventure (Couronneige) |
 | [Mégapagos](pokedex/565-carracosta.md) | Grotte Brawlers (Isolarmure), Tunnel Warm Up (Isolarmure) |
-| [Mélodelfe](pokedex/036-clefable.md) | Couronneige Snowy est, Scifub Chamber (Couronneige) |
+| [Mélodelfe](pokedex/036-clefable.md) | Couronneige, neige est, Scifub Chamber (Couronneige) |
 | [Mélofée](pokedex/035-clefairy.md) | Terres Sauvages 1 nord-est, Forêt de Lumirinth |
 | [Mélokrik](pokedex/402-kricketune.md) | Isolarmure 4 |
-| [Métalosse](pokedex/376-metagross.md) | Couronneige Snowy est |
+| [Métalosse](pokedex/376-metagross.md) | Couronneige, neige est |
 | [Métamorph](pokedex/132-ditto.md) | Terres Sauvages 3 nord |
 | [Métang](pokedex/375-metang.md) | Terres Sauvages 9 (dragon) |
-| Météno (Red Meteor) | Terres Sauvages 6 (Rixy Chamber), Isolarmure 9, Tunnel Warm Up (Isolarmure) |
+| Météno (météore rouge) | Terres Sauvages 6 (Rixy Chamber), Isolarmure 9, Tunnel Warm Up (Isolarmure) |
 | [Miamiasme](pokedex/568-trubbish.md) | Terres Sauvages 1 nord-est, Terres Sauvages 1 sud-ouest, Terres Sauvages 6 ouest |
 | [Miaouss de Galar](pokedex/052-meowth-galarian.md) | Route 4, Terres Sauvages 3 ouest, Route 7, Isolarmure 7 |
 | [Miasmax](pokedex/569-garbodor.md) | Terres Sauvages 3 sud, Terres Sauvages 8 (spectrale) |
 | [Migalos](pokedex/168-ariados.md) | Isolarmure 2 |
 | [Milobellus](pokedex/350-milotic.md) | Terres Sauvages 1 sud-ouest, Terres Sauvages 6 est, Terres Sauvages 9 (dragon) |
-| Mimiqui (Disguised) | Terres Sauvages 3 nord, Tree Base (Couronneige) |
+| Mimiqui (Déguisée) | Terres Sauvages 3 nord, Pied de l’arbre (Couronneige) |
 | [Mimitoss](pokedex/048-venonat.md) | Isolarmure 1 |
 | [Minidraco](pokedex/147-dratini.md) | Terres Sauvages 3 nord, Terres Sauvages 6 est, Route 9 |
 | [Minisange](pokedex/821-rookidee.md) | Forêt de Sleepwood, Route 1, Route 2, Route 3 |
 | [Minotaupe](pokedex/530-excadrill.md) | Liptoo Chamber (Couronneige), Tanoby Key (Couronneige) |
-| Mistigrix (Male) | Route 7, Isolarmure 8 |
-| [Momartik](pokedex/478-froslass.md) | Terres Sauvages 7 (glace) est, Couronneige Snowy est, Scifub Chamber (Couronneige) |
+| Mistigrix (mâle) | Route 7, Isolarmure 8 |
+| [Momartik](pokedex/478-froslass.md) | Terres Sauvages 7 (glace) est, Couronneige, neige est, Scifub Chamber (Couronneige) |
 | [Monorpale](pokedex/679-honedge.md) | Caverne Courageous (Route 10) |
 | [Monthracite](pokedex/839-coalossal.md) | Tunnel Warm Up (Isolarmure) |
-| Morpeko (Full Belly) | Route 7, Route 9, Isolarmure 5, Couronneige Graveyard |
+| Morpeko (Rassasié) | Route 7, Route 9, Isolarmure 5, Cimetière (Couronneige) |
 | [Morphéo](pokedex/351-castform.md) | Isolarmure 6 |
 | [Motisma](pokedex/479-rotom.md) | Isolarmure 5 |
-| [Motisma (Fan)](pokedex/479-rotom.md) | Kickenham |
-| [Motisma (Frost)](pokedex/479-rotom.md) | Kickenham |
-| [Motisma (Heat)](pokedex/479-rotom.md) | Kickenham |
-| [Motisma (Mow)](pokedex/479-rotom.md) | Kickenham |
-| [Motisma (Wash)](pokedex/479-rotom.md) | Kickenham |
+| [Motisma (Hélice)](pokedex/479-rotom.md) | Kickenham |
+| [Motisma (Froid)](pokedex/479-rotom.md) | Kickenham |
+| [Motisma (Chaleur)](pokedex/479-rotom.md) | Kickenham |
+| [Motisma (Tonte)](pokedex/479-rotom.md) | Kickenham |
+| [Motisma (Lavage)](pokedex/479-rotom.md) | Kickenham |
 | [Moufflair](pokedex/435-skuntank.md) | Isolarmure 5 |
-| [Moumouflon](pokedex/832-dubwool.md) | Terres Sauvages 4 ouest, Hameau Gelé (Couronneige), Couronneige Graveyard, Couronneige Snowy est, Resting Spot Entrance (Couronneige) |
-| [Moumouton](pokedex/831-wooloo.md) | Route 1, Terres Sauvages 4 est, Hameau Gelé (Couronneige), Couronneige Snowy est |
-| [Mouscoto](pokedex/794-buzzwole.md) | Couronneige Graveyard |
+| [Moumouflon](pokedex/832-dubwool.md) | Terres Sauvages 4 ouest, Hameau Gelé (Couronneige), Cimetière (Couronneige), Couronneige, neige est, Entrée de l’aire de repos (Couronneige) |
+| [Moumouton](pokedex/831-wooloo.md) | Route 1, Terres Sauvages 4 est, Hameau Gelé (Couronneige), Couronneige, neige est |
+| [Mouscoto](pokedex/794-buzzwole.md) | Cimetière (Couronneige) |
 | [Moustillon](pokedex/501-oshawott.md) | Forêt de Lumirinth |
 | [Moyade](pokedex/593-jellicent.md) | Terres Sauvages 1 sud-ouest, Route 9 |
 | [Muciole](pokedex/313-volbeat.md) | Isolarmure 4 |
@@ -457,7 +457,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Munja](pokedex/292-shedinja.md) | Terres Sauvages 5 (désert) sud |
 | [Munna](pokedex/517-munna.md) | Zone Slumbering |
 | [Mustébouée](pokedex/418-buizel.md) | Terres Sauvages 3 nord |
-| [Mygavolt](pokedex/596-galvantula.md) | Route 7, Couronneige Grassy est, Tree Base (Couronneige) |
+| [Mygavolt](pokedex/596-galvantula.md) | Route 7, Couronneige, plaine est, Pied de l’arbre (Couronneige) |
 | [Mysdibule](pokedex/303-mawile.md) | Terres Sauvages 3 (volcan), Route 10 |
 | [Mystherbe](pokedex/043-oddish.md) | Terres Sauvages 1 nord-est |
 | [Natu](pokedex/177-natu.md) | Terres Sauvages 1 nord-est |
@@ -466,16 +466,16 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Négapi](pokedex/312-minun.md) | Isolarmure 4 |
 | [Némélios](pokedex/668-pyroar.md) | Terres Sauvages 6 est, Terres Sauvages 6 ouest, Terres Sauvages 9 (dragon), Isolarmure 8 |
 | [Nénupiot](pokedex/270-lotad.md) | Route 2, Terres Sauvages 1 nord-ouest |
-| [Nidoking](pokedex/034-nidoking.md) | Couronneige Graveyard |
-| [Nidoqueen](pokedex/031-nidoqueen.md) | Couronneige Graveyard |
+| [Nidoking](pokedex/034-nidoking.md) | Cimetière (Couronneige) |
+| [Nidoqueen](pokedex/031-nidoqueen.md) | Cimetière (Couronneige) |
 | [Nidoran♀](pokedex/029-nidoran-f.md) | Terres Sauvages 1 nord-ouest |
 | [Nidoran♂](pokedex/032-nidoran-m.md) | Terres Sauvages 1 nord-est |
-| [Nigosier](pokedex/845-cramorant.md) | Terres Sauvages 3 nord, Terres Sauvages 6 est, Route 9, Isolarmure 7, Isolarmure 8, Couronneige Grassy est |
+| [Nigosier](pokedex/845-cramorant.md) | Terres Sauvages 3 nord, Terres Sauvages 6 est, Route 9, Isolarmure 7, Isolarmure 8, Couronneige, plaine est |
 | [Ningale](pokedex/290-nincada.md) | Terres Sauvages 1 nord-ouest, Route 5 |
 | [Nirondelle](pokedex/276-taillow.md) | Terres Sauvages 1 sud-ouest, Terres Sauvages 4 ouest |
 | [Noacier](pokedex/598-ferrothorn.md) | Caverne Courageous (Isolarmure) |
 | [Noadkoko d’Alola](pokedex/103-exeggutor-alolan.md) | Skifford |
-| [Noarfang](pokedex/164-noctowl.md) | Motorby est, Terres Sauvages 4 est, Couronneige Graveyard |
+| [Noarfang](pokedex/164-noctowl.md) | Motorby est, Terres Sauvages 4 est, Cimetière (Couronneige) |
 | [Noctunoir](pokedex/477-dusknoir.md) | Terres Sauvages 8 (spectrale) |
 | [Nodulithe](pokedex/524-roggenrola.md) | Mine de Galar 1, Mine de Galar 2, Motorby est |
 | [Noeunoeuf](pokedex/102-exeggcute.md) | Terres Sauvages 1 sud-ouest |
@@ -496,7 +496,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Ouisticram](pokedex/390-chimchar.md) | Mine de Galar 2 |
 | [Ouvrifier](pokedex/533-gurdurr.md) | Route 8 (désert) |
 | [Pachirisu](pokedex/417-pachirisu.md) | Isolarmure 5 |
-| [Pachyradjah](pokedex/879-copperajah.md) | Isolarmure 5, Couronneige Grassy est |
+| [Pachyradjah](pokedex/879-copperajah.md) | Isolarmure 5, Couronneige, plaine est |
 | [Palkia](pokedex/484-palkia.md) | Dynamax Adventure (Couronneige) |
 | [Pandarbare](pokedex/675-pangoro.md) | Terres Sauvages 8 (spectrale) |
 | [Pandespiègle](pokedex/674-pancham.md) | Route 3, Terres Sauvages 3 sud |
@@ -509,15 +509,15 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Phanpy](pokedex/231-phanpy.md) | Terres Sauvages 5 (désert) sud |
 | [Phione](pokedex/489-phione.md) | Underwater |
 | [Piclairon](pokedex/732-trumbeak.md) | Terres Sauvages 2 (ours) |
-| [Pierroteknik](pokedex/806-blacephalon.md) | Couronneige Grassy est |
+| [Pierroteknik](pokedex/806-blacephalon.md) | Couronneige, plaine est |
 | [Pifeuil](pokedex/274-nuzleaf.md) | Route 5 |
 | [Pijako](pokedex/441-chatot.md) | Isolarmure 5 |
 | [Pikachu](pokedex/025-pikachu.md) | Terres Sauvages 1 nord-ouest, Route 4, Dynamax Adventure (Couronneige) |
-| Pitrouille (Average) | Route 4, Motorby est |
+| Pitrouille (taille M) | Route 4, Motorby est |
 | [Plumeline](pokedex/741-oricorio.md) | Isolarmure 9 |
 | [Poissirène](pokedex/118-goldeen.md) | Terres Sauvages 1 sud-ouest, Forêt de Lumirinth |
 | [Poissoroy](pokedex/119-seaking.md) | Terres Sauvages 3 nord, Forêt de Lumirinth |
-| [Polagriffe](pokedex/614-beartic.md) | Terres Sauvages 7 (glace) ouest, Couronneige Snowy est |
+| [Polagriffe](pokedex/614-beartic.md) | Terres Sauvages 7 (glace) ouest, Couronneige, neige est |
 | [Polarhume](pokedex/613-cubchoo.md) | Route 8 grotte, Route 10, Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest |
 | [Ponchiot](pokedex/506-lillipup.md) | Terres Sauvages 1 sud-ouest |
 | [Pondralugon](pokedex/1018-archaludon.md) | Dynamax Adventure (Couronneige) |
@@ -530,7 +530,7 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Prismillon](pokedex/666-vivillon.md) | Isolarmure 8 |
 | [Psykokwak](pokedex/054-psyduck.md) | Forêt de Lumirinth |
 | [Psystigri](pokedex/677-espurr.md) | Route 5 |
-| [Ptéra](pokedex/142-aerodactyl.md) | Tunnel Warm Up (Isolarmure), Couronneige Graveyard |
+| [Ptéra](pokedex/142-aerodactyl.md) | Tunnel Warm Up (Isolarmure), Cimetière (Couronneige) |
 | [Ptitard](pokedex/060-poliwag.md) | Forêt de Lumirinth |
 | [Ptyranidur](pokedex/696-tyrunt.md) | Route 6 |
 | [Pyronille](pokedex/636-larvesta.md) | Terres Sauvages 4 ouest |
@@ -549,13 +549,13 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Rattatac](pokedex/020-raticate.md) | Isolarmure 1 |
 | [Rattatac d’Alola](pokedex/020-raticate-alolan.md) | Skifford |
 | [Rayquaza](pokedex/384-rayquaza.md) | Winscor |
-| [Regice](pokedex/378-regice.md) | Resting Spot Entrance (Couronneige) |
-| [Regidrago](pokedex/895-regidrago.md) | Couronneige Snowy est |
-| [Regieleki](pokedex/894-regieleki.md) | Couronneige Snowy est |
+| [Regice](pokedex/378-regice.md) | Entrée de l’aire de repos (Couronneige) |
+| [Regidrago](pokedex/895-regidrago.md) | Couronneige, neige est |
+| [Regieleki](pokedex/894-regieleki.md) | Couronneige, neige est |
 | [Regigigas](pokedex/486-regigigas.md) | Dynamax Adventure (Couronneige) |
-| [Regirock](pokedex/377-regirock.md) | Couronneige Grassy est |
-| [Registeel](pokedex/379-registeel.md) | Couronneige Graveyard |
-| [Relicanth](pokedex/369-relicanth.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Couronneige Snowy est |
+| [Regirock](pokedex/377-regirock.md) | Couronneige, plaine est |
+| [Registeel](pokedex/379-registeel.md) | Cimetière (Couronneige) |
+| [Relicanth](pokedex/369-relicanth.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Couronneige, neige est |
 | [Reshiram](pokedex/643-reshiram.md) | Dynamax Adventure (Couronneige) |
 | [Rémoraid](pokedex/223-remoraid.md) | Terres Sauvages 3 nord |
 | [Rhinastoc](pokedex/464-rhyperior.md) | Grotte Brawlers (Isolarmure) |
@@ -564,13 +564,13 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Rhinolove](pokedex/528-swoobat.md) | Liptoo Chamber (Couronneige), Tanoby Key (Couronneige) |
 | [Riolu](pokedex/447-riolu.md) | Route 5, Terres Sauvages 3 ouest |
 | [Rocabot](pokedex/744-rockruff.md) | Terres Sauvages 1 sud-est, Motorby, Terres Sauvages 3 ouest, Terres Sauvages 5 (désert) nord, Terres Sauvages 6 ouest, Isolarmure 1, Isolarmure 2 |
-| [Ronflex](pokedex/143-snorlax.md) | Hameau Gelé (Couronneige), Resting Spot Entrance (Couronneige) |
+| [Ronflex](pokedex/143-snorlax.md) | Hameau Gelé (Couronneige), Entrée de l’aire de repos (Couronneige) |
 | [Rongourmand](pokedex/819-skwovet.md) | Forêt de Sleepwood, Route 1, Route 3 |
-| [Rongrigou](pokedex/820-greedent.md) | Couronneige Graveyard |
+| [Rongrigou](pokedex/820-greedent.md) | Cimetière (Couronneige) |
 | [Rosabyss](pokedex/368-gorebyss.md) | Isolarmure 5 |
 | [Rototaupe](pokedex/529-drilbur.md) | Mine de Galar 1, Liptoo Chamber (Couronneige) |
 | [Roublenard](pokedex/828-thievul.md) | Route 7, Terres Sauvages 8 (spectrale) |
-| [Roucarnage](pokedex/018-pidgeot.md) | Isolarmure 5, Couronneige Graveyard |
+| [Roucarnage](pokedex/018-pidgeot.md) | Isolarmure 5, Cimetière (Couronneige) |
 | [Rozbouton](pokedex/406-budew.md) | Terres Sauvages 1 nord-est, Route 4 |
 | [Rubombelle](pokedex/743-ribombee.md) | Isolarmure 9 |
 | [Sabelette d’Alola](pokedex/027-sandshrew-alolan.md) | Skifford |
@@ -583,18 +583,18 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Scalproie](pokedex/625-bisharp.md) | Terres Sauvages 6 ouest |
 | [Scarabrute](pokedex/127-pinsir.md) | Terres Sauvages 6 ouest |
 | [Scarhino](pokedex/214-heracross.md) | Terres Sauvages 6 ouest |
-| [Scolocendre](pokedex/851-centiskorch.md) | Couronneige Grassy est |
+| [Scolocendre](pokedex/851-centiskorch.md) | Couronneige, plaine est |
 | [Scorplane](pokedex/207-gligar.md) | Terres Sauvages 3 (volcan), Terres Sauvages 3 sud |
 | [Scrutella](pokedex/574-gothita.md) | Terres Sauvages 1 nord-ouest |
 | [Sepiatop](pokedex/686-inkay.md) | Terres Sauvages 1 sud-est |
 | [Serpang](pokedex/367-huntail.md) | Isolarmure 6 |
 | [Séléroc](pokedex/337-lunatone.md) | Terres Sauvages 3 sud, Route 8 (désert) |
-| [Séracrawl](pokedex/713-avalugg.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Tree Base (Couronneige) |
+| [Séracrawl](pokedex/713-avalugg.md) | Terres Sauvages 7 (glace) est, Terres Sauvages 7 (glace) ouest, Pied de l’arbre (Couronneige) |
 | [Séviper](pokedex/336-seviper.md) | Terres Sauvages 3 sud |
 | [Sharpedo](pokedex/319-sharpedo.md) | Terres Sauvages 6 est, Terres Sauvages 9 (dragon), Isolarmure 1, Isolarmure 2, Isolarmure 3, Isolarmure 5, Isolarmure 7, Isolarmure 9 |
 | [Shaymin](pokedex/492-shaymin.md) | Terres Sauvages 2 (ours) |
 | [Shifours](pokedex/892-urshifu.md) | Isolarmure 8 |
-| [Shifours (Rapid Strike)](pokedex/892-urshifu.md) | Isolarmure 5 |
+| [Shifours (Mille Poings)](pokedex/892-urshifu.md) | Isolarmure 5 |
 | [Simularbre](pokedex/185-sudowoodo.md) | Terres Sauvages 2 (ours), Motorby est, Terres Sauvages 5 (désert) nord |
 | [Sinistrail](pokedex/781-dhelmise.md) | Terres Sauvages 1 sud-ouest, Terres Sauvages 3 nord |
 | [Skelénox](pokedex/355-duskull.md) | Terres Sauvages 3 nord, Terres Sauvages 3 sud |
@@ -606,11 +606,11 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Solochi](pokedex/633-deino.md) | Route 7 |
 | [Sonistrelle](pokedex/714-noibat.md) | Mine de Galar 1, Mine de Galar 2, Terres Sauvages 3 (volcan), Terres Sauvages 6 (Rixy Chamber), Route 8 grotte |
 | [Soporifik](pokedex/096-drowzee.md) | Forêt de Lumirinth |
-| [Sorbouboul](pokedex/584-vanilluxe.md) | Route 10, Resting Spot Entrance (Couronneige) |
+| [Sorbouboul](pokedex/584-vanilluxe.md) | Route 10, Entrée de l’aire de repos (Couronneige) |
 | [Sorboul](pokedex/583-vanillish.md) | Route 8 (neige), Route 10, Terres Sauvages 7 (glace) est |
-| [Sorcilence](pokedex/858-hatterene.md) | Tree Base (Couronneige) |
+| [Sorcilence](pokedex/858-hatterene.md) | Pied de l’arbre (Couronneige) |
 | [Sovkipou](pokedex/767-wimpod.md) | Mine de Galar 2 |
-| [Spectreval](pokedex/897-spectrier.md) | Resting Spot (Couronneige) |
+| [Spectreval](pokedex/897-spectrier.md) | Aire de repos (Couronneige) |
 | [Spectrum](pokedex/093-haunter.md) | Route 8 (désert) |
 | [Spinda](pokedex/327-spinda.md) | Isolarmure 4 |
 | [Spiritomb](pokedex/442-spiritomb.md) | Terres Sauvages 3 (volcan) |
@@ -623,8 +623,8 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Suicune](pokedex/245-suicune.md) | Dynamax Adventure (Couronneige) |
 | [Sulfura](pokedex/146-moltres.md) | Dynamax Adventure (Couronneige) |
 | [Sulfura de Galar](pokedex/146-moltres-galarian.md) | Isolarmure 4 |
-| [Sylveroy](pokedex/898-calyrex.md) | Resting Spot (Couronneige) |
-| [Tarenbulle](pokedex/752-araquanid.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest, Terres Sauvages 9 (dragon), Couronneige Grassy est, Tree Base (Couronneige) |
+| [Sylveroy](pokedex/898-calyrex.md) | Aire de repos (Couronneige) |
+| [Tarenbulle](pokedex/752-araquanid.md) | Terres Sauvages 1 nord-ouest, Terres Sauvages 1 sud-ouest, Terres Sauvages 9 (dragon), Couronneige, plaine est, Pied de l’arbre (Couronneige) |
 | [Tarinor](pokedex/299-nosepass.md) | Terres Sauvages 5 (désert) nord |
 | [Tarinorme](pokedex/476-probopass.md) | Terres Sauvages 5 (désert) sud |
 | [Tarpaud](pokedex/186-politoed.md) | Route 2 |
@@ -663,10 +663,10 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Tritox](pokedex/757-salandit.md) | Terres Sauvages 3 nord |
 | [Tropius](pokedex/357-tropius.md) | Terres Sauvages 2 (ours) |
 | [Trousselin](pokedex/707-klefki.md) | Isolarmure 8 |
-| [Tutafeh](pokedex/562-yamask.md) | Couronneige Grassy est |
+| [Tutafeh](pokedex/562-yamask.md) | Couronneige, plaine est |
 | [Tutafeh de Galar](pokedex/562-yamask-galarian.md) | Route 6, Terres Sauvages 5 (désert) nord, Terres Sauvages 5 (désert) sud, Route 8 (désert) |
 | [Tutankafer](pokedex/563-cofagrigus.md) | Isolarmure 7 |
-| [Tutétékri](pokedex/867-runerigus.md) | Couronneige Graveyard |
+| [Tutétékri](pokedex/867-runerigus.md) | Cimetière (Couronneige) |
 | [Tygnon](pokedex/107-hitmonchan.md) | Motorby est |
 | [Type:0](pokedex/772-type-null.md) | Kickenham |
 | [Typhlosion](pokedex/157-typhlosion.md) | Dynamax Adventure (Couronneige) |
@@ -677,22 +677,22 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Venalgue](pokedex/690-skrelp.md) | Terres Sauvages 1 nord-ouest, Mine de Galar 1 |
 | [Venipatte](pokedex/543-venipede.md) | Terres Sauvages 2 (ours) |
 | [Verpom](pokedex/840-applin.md) | Route 5, Isolarmure 3, Isolarmure 5 |
-| [Vémini](pokedex/803-poipole.md) | Ludester, Couronneige Grassy est |
+| [Vémini](pokedex/803-poipole.md) | Ludester, Couronneige, plaine est |
 | [Vibraninf](pokedex/329-vibrava.md) | Route 6, Terres Sauvages 5 (désert) sud |
 | [Vipélierre](pokedex/495-snivy.md) | Old Chister |
 | [Viridium](pokedex/640-virizion.md) | Dynamax Adventure (Couronneige) |
 | [Vivaldaim](pokedex/585-deerling.md) | Terres Sauvages 1 nord-ouest |
 | [Volcanion](pokedex/721-volcanion.md) | Dynamax Adventure (Couronneige) |
 | [Volcaropod](pokedex/219-magcargo.md) | Isolarmure 2 |
-| [Voltoutou](pokedex/835-yamper.md) | Route 2, Couronneige Graveyard |
+| [Voltoutou](pokedex/835-yamper.md) | Route 2, Cimetière (Couronneige) |
 | [Vorastérie](pokedex/747-mareanie.md) | Terres Sauvages 6 ouest |
 | [Vortente](pokedex/455-carnivine.md) | Isolarmure 5 |
 | [Wagomine](pokedex/838-carkol.md) | Mine de Galar 1, Terres Sauvages 3 (volcan) |
 | [Wailmer](pokedex/320-wailmer.md) | Terres Sauvages 3 nord |
-| [Wailord](pokedex/321-wailord.md) | Route 9, Terres Sauvages 7 (glace) est, Terres Sauvages 9 (dragon), Isolarmure 2, Isolarmure 3, Isolarmure 7, Couronneige Snowy est |
+| [Wailord](pokedex/321-wailord.md) | Route 9, Terres Sauvages 7 (glace) est, Terres Sauvages 9 (dragon), Isolarmure 2, Isolarmure 3, Isolarmure 7, Couronneige, neige est |
 | [Wattapik](pokedex/871-pincurchin.md) | Route 9 |
 | [Wattouat](pokedex/179-mareep.md) | Terres Sauvages 1 nord-est |
-| Wimessir (Male) | Forêt de Lumirinth, Route 10 |
+| Wimessir (mâle) | Forêt de Lumirinth, Route 10 |
 | [Wushours](pokedex/891-kubfu.md) | Isolarmure Dojo |
 | [Xerneas](pokedex/716-xerneas.md) | Forêt de Lumirinth |
 | [Yanmega](pokedex/469-yanmega.md) | Isolarmure 6 |
@@ -704,11 +704,11 @@ Liste des Pokémon présents dans les tableaux de zones (les évolutions et cert
 | [Zekrom](pokedex/644-zekrom.md) | Dynamax Adventure (Couronneige) |
 | [Zeraora](pokedex/807-zeraora.md) | Kickenham |
 | [Zéblitz](pokedex/523-zebstrika.md) | Isolarmure 7 |
-| [Zéroïd](pokedex/793-nihilego.md) | Couronneige Graveyard |
+| [Zéroïd](pokedex/793-nihilego.md) | Cimetière (Couronneige) |
 | [Zigzaton de Galar](pokedex/263-zigzagoon-galarian.md) | Route 2, Route 3, Terres Sauvages 8 (spectrale) |
 | [Zorua](pokedex/570-zorua.md) | Terres Sauvages 8 (spectrale) |
 | [Zygarde](pokedex/718-zygarde.md) | Greenbury |
-| [Zygarde (Complete)](pokedex/718-zygarde.md) | Mine de Galar 2 |
+| [Zygarde (Parfaite)](pokedex/718-zygarde.md) | Mine de Galar 2 |
 
 ---
 *Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*

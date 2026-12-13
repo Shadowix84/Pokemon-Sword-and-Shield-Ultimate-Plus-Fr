@@ -44,7 +44,7 @@
 | Terres Sauvages 8 (spectrale) | Sur la carte | 100 |  |
 | Isolarmure 2 | Sur la carte | 100 |  |
 | Isolarmure 9 | Sur la carte | 100 |  |
-| Couronneige Graveyard | Sur la carte | 100 |  |
+| Cimetière (Couronneige) | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -35,7 +35,7 @@
 | Terres Sauvages 8 (spectrale) | Antre de Raid | 2 |  |
 | Terres Sauvages 9 (dragon) | Antre de Raid | 2 |  |
 | Hameau Gelé (Couronneige) | Herbes | 10 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 4 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 4 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

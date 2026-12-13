@@ -33,7 +33,7 @@
 | Terres Sauvages 3 (volcan) | Sur la carte | 100 |  |
 | Terres Sauvages 6 (Rixy Chamber) | Herbes | 10 |  |
 | Isolarmure 7 | Sur la carte | 100 |  |
-| Couronneige Grassy est | Sur la carte | 100 |  |
+| Couronneige, plaine est | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

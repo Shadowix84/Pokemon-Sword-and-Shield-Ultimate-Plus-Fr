@@ -34,7 +34,7 @@
 | Terres Sauvages 5 (désert) sud | Antre de Raid | 2 |  |
 | Terres Sauvages 6 ouest | Antre de Raid | 2 |  |
 | Terres Sauvages 6 est | Antre de Raid | 2 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 4 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 4 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

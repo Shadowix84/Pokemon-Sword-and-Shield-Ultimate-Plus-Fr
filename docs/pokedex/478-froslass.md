@@ -28,7 +28,7 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Terres Sauvages 7 (glace) est | Herbes | 4 |  |
-| Couronneige Snowy est | Herbes | 5 |  |
+| Couronneige, neige est | Herbes | 5 |  |
 | Scifub Chamber (Couronneige) | Herbes | 24 |  |
 
 ---

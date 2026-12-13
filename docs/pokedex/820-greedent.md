@@ -27,7 +27,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Couronneige Graveyard | Herbes | 4 |  |
+| Cimetière (Couronneige) | Herbes | 4 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

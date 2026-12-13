@@ -28,8 +28,8 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Terres Sauvages 5 (désert) nord | Herbes | 5 |  |
-| Couronneige Grassy est | Herbes | 10 |  |
-| Tree Base (Couronneige) | Herbes | 10 |  |
+| Couronneige, plaine est | Herbes | 10 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

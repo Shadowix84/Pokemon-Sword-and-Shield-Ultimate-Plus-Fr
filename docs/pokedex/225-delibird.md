@@ -23,7 +23,7 @@
 |---|---|---:|---|
 | Terres Sauvages 7 (glace) est | Herbes | 10 |  |
 | Route 8 (neige) | Herbes | 10 |  |
-| Couronneige Snowy est | Herbes | 5 |  |
+| Couronneige, neige est | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

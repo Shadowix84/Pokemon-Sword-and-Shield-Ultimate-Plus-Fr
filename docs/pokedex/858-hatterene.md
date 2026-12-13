@@ -46,7 +46,7 @@
 | Isle of Armor 5 | Antre de Raid | 2 | Forme Gigamax |
 | Isle of Armor 6 | Antre de Raid | 2 | Forme Gigamax |
 | Isle of Armor 7 | Antre de Raid | 2 | Forme Gigamax |
-| Tree Base (Couronneige) | Herbes | 1 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 1 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

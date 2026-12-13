@@ -21,7 +21,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Couronneige Snowy est | Légendaire | 100 | Amener Regirock, Regice et Registeel à la porte du temple. |
+| Couronneige, neige est | Légendaire | 100 | Amener Regirock, Regice et Registeel à la porte du temple. |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

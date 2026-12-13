@@ -22,8 +22,8 @@
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
 | Terres Sauvages 9 (dragon) | Herbes | 10 |  |
-| Tree Base (Couronneige) | Herbes | 4 |  |
-| Couronneige Snowy est | Herbes | 10 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 4 |  |
+| Couronneige, neige est | Herbes | 10 |  |
 | Scifub Chamber (Couronneige) | Herbes | 11 |  |
 
 ---

@@ -29,7 +29,7 @@
 |---|---|---:|---|
 | Terres Sauvages 7 (glace) est | Méga Canne | 60 |  |
 | Terres Sauvages 7 (glace) ouest | Herbes | 20 |  |
-| Tree Base (Couronneige) | Herbes | 10 |  |
+| Pied de l’arbre (Couronneige) | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

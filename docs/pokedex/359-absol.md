@@ -23,8 +23,8 @@
 |---|---|---:|---|
 | Terres Sauvages 7 (glace) ouest | Herbes | 6 |  |
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
-| Couronneige Snowy est | Herbes | 4 |  |
-| Resting Spot Entrance (Couronneige) | Herbes | 5 |  |
+| Couronneige, neige est | Herbes | 4 |  |
+| Entrée de l’aire de repos (Couronneige) | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

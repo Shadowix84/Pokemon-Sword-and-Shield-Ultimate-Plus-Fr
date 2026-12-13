@@ -30,8 +30,8 @@
 | Terres Sauvages 7 (glace) ouest | Herbes | 20 |  |
 | Hameau Gelé (Couronneige) | Herbes | 20 |  |
 | Hameau Gelé (Couronneige) | Sur la carte | 100 |  |
-| Couronneige Snowy est | Herbes | 20 |  |
-| Couronneige Snowy est | Sur la carte | 100 |  |
+| Couronneige, neige est | Herbes | 20 |  |
+| Couronneige, neige est | Sur la carte | 100 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

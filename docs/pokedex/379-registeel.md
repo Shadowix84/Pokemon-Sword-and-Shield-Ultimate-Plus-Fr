@@ -21,7 +21,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Couronneige Graveyard | Légendaire | 100 | Apporter une Peau Métal à la porte du temple. |
+| Cimetière (Couronneige) | Légendaire | 100 | Apporter une Peau Métal à la porte du temple. |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

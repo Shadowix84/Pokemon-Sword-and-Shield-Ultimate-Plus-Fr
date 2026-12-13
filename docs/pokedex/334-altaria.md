@@ -34,7 +34,7 @@
 | Terres Sauvages 9 (dragon) | Antre de Raid | 2 |  |
 | Dynamax Adventure (Couronneige) | Antre de Raid | 2 |  |
 | Hameau Gelé (Couronneige) | Herbes | 4 |  |
-| Couronneige Grassy est | Herbes | 5 |  |
+| Couronneige, plaine est | Herbes | 5 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

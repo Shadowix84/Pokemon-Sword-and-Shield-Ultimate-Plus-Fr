@@ -27,7 +27,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Couronneige Snowy est | Herbes | 1 |  |
+| Couronneige, neige est | Herbes | 1 |  |
 | Scifub Chamber (Couronneige) | Herbes | 10 |  |
 
 ---

@@ -29,7 +29,7 @@
 |---|---|---:|---|
 | Grotte Brawlers (Isolarmure) | Herbes | 10 |  |
 | Tunnel Warm Up (Isolarmure) | Herbes | 10 |  |
-| Couronneige Grassy est | Herbes | 10 |  |
+| Couronneige, plaine est | Herbes | 10 |  |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

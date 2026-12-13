@@ -27,7 +27,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Couronneige Grassy est | Légendaire | 100 | Interagir avec l’Ultra-Brèche. |
+| Couronneige, plaine est | Légendaire | 100 | Interagir avec l’Ultra-Brèche. |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*
