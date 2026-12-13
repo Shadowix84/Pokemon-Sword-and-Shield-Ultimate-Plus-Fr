@@ -1,5 +1,23 @@
 # Installation, émulateurs et sauvegardes
 
+## Quelle version choisir ?
+
+```mermaid
+flowchart TD
+    A{"Envie d'objets rares et de vitamines<br>faciles et pas chers ?"}
+    A -- Oui --> B{"Jeu sur GBA ou 3DS,<br>ou peur des ralentissements ?"}
+    A -- Non --> C{"Jeu sur GBA ou 3DS,<br>ou peur des ralentissements ?"}
+    B -- Oui --> D["Casual + Performance"]
+    B -- Non --> E["Casual"]
+    C -- Oui --> F["Performance"]
+    C -- Non --> G["Standard"]
+```
+
+*D’après le schéma du [dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus).*
+
+## Quelle ROM de Rouge Feu ?
+Les deux révisions américaines fonctionnent : il existe un patch anglais pour la **1.0** et un autre pour la **1.1**, et les deux donnent exactement le même jeu. Si tu ne connais pas ta révision, essaie un patch ; s’il est refusé, prends l’autre.
+
 ## Installer le jeu
 1. Procure-toi légalement ta propre ROM de *Pokémon Rouge Feu* (USA).
 2. Ouvre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).

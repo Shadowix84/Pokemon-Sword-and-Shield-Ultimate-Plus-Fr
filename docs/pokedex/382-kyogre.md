@@ -21,7 +21,7 @@
 
 | Zone | Méthode | Taux indiqué | Remarque |
 |---|---|---:|---|
-| Terres Sauvages 7 (glace) est | Légendaire | 100 | Amener Relicanth et Wailord aux points de plongée, puis surfer dans les Terres Sauvages 6 pour rencontrer Kyogre |
+| Terres Sauvages 7 (glace) est | Légendaire | 100 | Amener Relicanth et Wailord aux points de plongée, puis surfer pour rencontrer Kyogre (le wiki cite les Terres Sauvages 6 et 7) |
 
 ---
 *D’après le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. Données non vérifiées en jeu.*

@@ -58,6 +58,8 @@ Outil conseillé : [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/),
 
 ## Empreintes des ROM
 
+Les empreintes ont été comparées à celles des patchs officiels ([sources](docs/sources.md)).
+
 <details>
 <summary>Vérifier sans site internet</summary>
 

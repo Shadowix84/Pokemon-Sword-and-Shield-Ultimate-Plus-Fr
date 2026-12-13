@@ -24,7 +24,7 @@
 | Manaphy, Phione | Œufs étranges dans le sous-marin |
 | Shaymin | Faire les échanges des starters d’Unys : Terres Sauvages 2 |
 | Zarude | Récompense de la Tour de Combat des Terres Sauvages |
-| Kyogre, Groudon | Relicanth et Wailord dans l’équipe, braille sous l’eau ; puis Terres Sauvages 7 et 3 |
+| Kyogre, Groudon | Relicanth et Wailord dans l’équipe, braille sous l’eau ; puis Terres Sauvages 7 (Kyogre ; une remarque du wiki dit 6) et 3 (Groudon) |
 
 ## Isolarmure
 | Pokémon | Comment |

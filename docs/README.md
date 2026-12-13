@@ -11,6 +11,7 @@
 | [Zones d’Isolarmure](zones-isolarmure.md) | Idem | Oui |
 | [Zones de Couronneige](zones-couronneige.md) | Idem | Oui |
 | [Où trouver chaque Pokémon](pokemon-par-nom.md) | Index par nom | Oui |
+| [Cartes](cartes.md) | Galar, Terres Sauvages, Isolarmure, Couronneige | Peu |
 | [Évolutions](evolutions.md) | Toutes les conditions | Non |
 | [Échanges](echanges.md) | Starters par échange | Oui |
 | [Personnages et boutiques](pnj-et-boutiques.md) | Services et objets en vente | Oui |
@@ -19,7 +20,7 @@
 | [Légendaires](legendaires.md) | Comment les obtenir | Oui |
 | [Codes cadeaux](codes-cadeaux.md) | Pokémon offerts à Winscor | Oui |
 
-Ces pages adaptent en français le wiki officiel du hack. Une erreur ? [Signale-la](../../../issues/new/choose).
+Ces pages adaptent en français le wiki officiel du hack. Voir [Sources et vérifications](sources.md). Une erreur ? [Signale-la](../../../issues/new/choose).
 
 ---
 *Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
