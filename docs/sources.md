@@ -24,7 +24,7 @@ Dernière vérification : **13 décembre 2026**.
 | Contenu comparé au wiki | Résultat |
 |---|---|
 | Statistiques, types et lieux des 1 027 fiches | Aucun écart |
-| Pokémon présents dans les 76 zones | Aucun écart |
+| Pokémon, niveaux et pourcentages des 76 zones | Aucun écart |
 | 461 évolutions (nombre de lignes) | Complet |
 | 20 codes cadeaux | Identiques |
 | Noms des villes et des principaux objets | Conformes à la base PokeAPI |
