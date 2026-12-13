@@ -12,7 +12,14 @@
 | Moticyclette aquatique | Route 9, sauver un homme de la Team Yell | 6 Badges |
 | Lunettes de plongée | Penny, hôtel de cristal de Ludester | 5 Badges |
 | Coupe-arbre (*Cutter*) | Sauver le Morpeko, via les Terres Sauvages 5, 6 et Rixy Chamber | 5 Badges |
-| Bracelet Z | Vieil homme des Terres Sauvages 1 | — |
+| Bracelet Z | Vieil homme près du pont, Terres Sauvages 1 nord | Trouver et battre son Bourrinos (Terres Sauvages 1 nord-est), puis le lui rendre |
+| Méga-Anneau | Bianca, maison la plus proche de l’hôtel à Motorby | Battre sa Méga-Altaria niveau 25 avec un seul Pokémon |
+| Pilule Talent (*Ability Pill*) | Maman, à Paddoxton | Un objet au hasard par jour, parmi 15 |
+| Charme Chroma | Maman, à Paddoxton | Fait partie des mêmes objets quotidiens |
+| Canne | En haut de l’escalier de ta chambre | Début d’une nouvelle partie |
+| Super Canne | Pêcheur, maison la plus à gauche de Corrifey | — |
+| Méga Canne | Pêcheur, île enneigée à droite de la route 9 | — |
+| Cube Zygarde | Personnage de la maison en haut à gauche de Greenbury | Avoir capturé Zygarde |
 | Câble Link | Vendeur des Terres Sauvages 3 sud | 3 Badges |
 | Passe d’Isolarmure | Parler à Tarak au labo de Sonya | Avoir battu Tarak en finale |
 | Passe de Couronneige | Battre Apia au Dojo | Histoire d’Isolarmure finie |
@@ -56,6 +63,15 @@ Il peut exister d’autres cellules : voir le [wiki](https://ddaretrogamer.githu
 | Fossile Dragon (Fossilized Drake) | Route 6 | Répétable auprès d’un personnage |
 | Fossile Poisson (Fossilized Fish) | Route 6 | Répétable auprès d’un personnage |
 | Fossile Aileron (Fossilized Dino) | Route 6 | Répétable auprès d’un personnage |
+
+Les quatre fossiles de Galar se trouvent aussi ailleurs :
+
+| Fossile | Autre emplacement |
+|---|---|
+| Fossile Oiseau | Route 2, île près de la maison de Magnolia (Surf) |
+| Fossile Aileron | Terres Sauvages 7 (glace) ouest, tout à gauche (Surf) |
+| Fossile Dragon | Terres Sauvages 1 nord-est, en bas des escaliers, tout à droite |
+| Fossile Poisson | Terres Sauvages 2, coin en haut à gauche |
 
 ---
 *Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*

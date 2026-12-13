@@ -20,6 +20,15 @@ Dernière vérification : **13 décembre 2026**.
 | Les empreintes des 4 versions anglaises | Identiques à celles inscrites dans les patchs officiels |
 | Les 5 principaux bugs connus | PokéCommunity |
 
+## Contrôle des données
+| Contenu comparé au wiki | Résultat |
+|---|---|
+| Statistiques, types et lieux des 1 027 fiches | Aucun écart |
+| Pokémon présents dans les 76 zones | Aucun écart |
+| 461 évolutions (nombre de lignes) | Complet |
+| 20 codes cadeaux | Identiques |
+| Noms des villes et des principaux objets | Conformes à la base PokeAPI |
+
 ## Différences relevées
 - La page d’accueil du wiki indique encore la version **1.2.1.1**.
 - **Kyogre** : le wiki annonce les Terres Sauvages 7 (glace), mais une remarque de la fiche parle des Terres Sauvages 6.
