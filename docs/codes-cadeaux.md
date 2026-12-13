@@ -1,6 +1,12 @@
 # Codes cadeaux de Winscor
 
-Au Centre Pokémon de **Winscor** (*Wyndon*), interagis avec l’objet cadeau et saisis un code. Les Pokémon sont au niveau 60 (sauf Évoli). Les codes restent les mêmes en français.
+**Où les entrer :**
+1. Va à **Winscor** (*Wyndon*).
+2. Entre dans le **Centre Pokémon**.
+3. Parle à l’**objet cadeau** ([voir à quoi il ressemble](https://i.ibb.co/vPydYTf/wyndon-gift.png)).
+4. Tape le code.
+
+Les Pokémon sont au niveau 60 (sauf Évoli). Les codes restent les mêmes en français.
 
 | Code | Pokémon | Chromatique |
 |---|---|---|

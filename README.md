@@ -18,7 +18,7 @@ Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Sh
 
 > ℹ️ **Accord** : Phantonomy, auteur de la version anglaise, **n'a pas encore validé** cette traduction française. Une demande lui a été envoyée ; cette mention sera mise à jour dès sa réponse.
 
-**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
+**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
 
 ## Avancement
 | Étape | État |
@@ -28,6 +28,18 @@ Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Sh
 | Noms, menus, combats | À faire |
 | Histoire, puis descriptions et Pokédex | À faire |
 | Tests en jeu et première version | À faire |
+
+**Ampleur du travail (estimation) :** environ 180 000 mots, répartis en 30 lots.
+
+| Lots | Contenu | Mots environ |
+|---|---|---:|
+| 1 et 2 | Noms, menus, combats | 10 000 |
+| 3 à 10 | Histoire | 51 000 |
+| 11 à 16 | Descriptions et Pokédex | 37 000 |
+| 17 à 20 | Autres dialogues et descriptions | 20 000 |
+| 21 à 30 | Textes peut-être jamais affichés | 61 000 |
+
+Aucune date de sortie n’est annoncée.
 
 ## Le jeu
 Tu pars de Paddoxton pour relever le Défi des Arènes de Galar, avec ton ami et rival Nabil. Au fil des combats, le phénomène Dynamax révèle une menace bien plus grande qu'un tournoi.
@@ -85,6 +97,42 @@ Ta ROM doit correspondre exactement à l'une de ces empreintes.
 | Casual | `B3287AF4` | `daa2f89934d2c0447d5271dabeba86bfba04e1fd` | `SwSh_patch_[version]_casual.bps` |
 | Performance | `7E38C5C5` | `4858cc3d7b335bb5eed553861d7a4a17bad9ce2c` | `SwSh_patch_[version]_performance.bps` |
 | Casual + Performance | `08E52A1A` | `932323d1fa3732d8673d1319fa86ed4df41087b9` | `SwSh_patch_[version]_casual_performance.bps` |
+
+## Codes cadeaux
+
+**Où les entrer :**
+1. Va à **Winscor** (*Wyndon*).
+2. Entre dans le **Centre Pokémon**.
+3. Parle à l’**objet cadeau** ([voir à quoi il ressemble](https://i.ibb.co/vPydYTf/wyndon-gift.png)).
+4. Tape le code.
+
+<details>
+<summary><b>Voir les 20 codes</b> (révèle des Pokémon)</summary>
+
+| Code | Pokémon | Chromatique |
+|---|---|---|
+| `3211` | Zacian | oui |
+| `4092` | Zamazenta | oui |
+| `4284` | Éthernatos | oui |
+| `4418` | Évoli (niveau 5) | oui |
+| `4493` | Mackogneur | oui |
+| `5377` | Corvaillus | oui |
+| `5563` | Charmilly | oui |
+| `7060` | Victini | non |
+| `7268` | Meloetta | non |
+| `7877` | Diancie | non |
+| `7909` | Hoopa — avec le Vase Scellé | non |
+| `7950` | Marshadow | non |
+| `8033` | Zarude | non |
+| `8992` | Melmetal | oui |
+| `2023` | Dracaufeu | oui |
+| `oizber` | 2 × Sylveroy (cavaliers) | oui |
+| `ufhgdz` | Pikachu de Sacha | oui |
+| `jsvmru` | Rayquaza | oui |
+| `uhqyek` | Deoxys | oui |
+| `bluestars4` | Mewtwo | oui |
+
+</details>
 
 ## Questions fréquentes
 <details><summary><b>Quelle version choisir ?</b></summary>
