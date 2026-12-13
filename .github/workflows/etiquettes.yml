@@ -1,0 +1,27 @@
+name: Étiquettes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/etiquettes.yml]
+permissions:
+  issues: write
+jobs:
+  creer:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          creer() { gh label create "$1" --color "$2" --force; }
+          for n in "faute de traduction" "texte coupé" "texte non traduit"; do creer "$n" d4c5f9; done
+          creer "bug bloquant" b60205
+          creer "suggestion" a2eeef
+          creer "à trier" ededed
+          creer "confirmé" 0e8a16
+          creer "infos manquantes" fbca04
+          creer "corrigé – prochaine version" 5319e7
+          creer "doublon" cfd3d7
+          creer "mauvaise ROM" e99695
+          for n in "ROM Standard" "ROM Casual" "ROM Performance" "ROM Casual + Performance"; do creer "$n" 1d76db; done

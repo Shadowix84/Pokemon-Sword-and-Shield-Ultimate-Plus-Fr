@@ -1,0 +1,61 @@
+name: Publier une release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version (exemple : FR1.2.1.3)"
+        required: true
+permissions:
+  contents: write
+  issues: write
+  discussions: write
+concurrency: publication
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contrôler
+        run: |
+          test "$GITHUB_REF_NAME" = main
+          python3 github/verifier_publication.py "$VERSION"
+          if gh release view "$VERSION" >/dev/null 2>&1 || git ls-remote --exit-code --tags origin "refs/tags/$VERSION"; then
+            echo "La version $VERSION existe déjà."; exit 1
+          fi
+      - name: Créer la release
+        run: |
+          gh issue list --state open --label "corrigé – prochaine version" --limit 500 --json number,title > "$RUNNER_TEMP/issues.json"
+          python3 github/notes_release.py "publication/$VERSION/release.md" "$RUNNER_TEMP/issues.json" "$RUNNER_TEMP/notes.md"
+          gh release create "$VERSION" publication/"$VERSION"/*.bps --target "$GITHUB_SHA" --title "SwSh Ultimate Plus $VERSION" --notes-file "$RUNNER_TEMP/notes.md" --latest
+      - name: Fermer les issues corrigées
+        run: |
+          for n in $(jq -r '.[].number' "$RUNNER_TEMP/issues.json"); do
+            gh issue close "$n" --comment "Corrigé dans la version $VERSION."
+          done
+      - name: Mettre à jour le README et le journal
+        run: |
+          cp "publication/$VERSION/README.md" README.md
+          cp "publication/$VERSION/CHANGELOG.md" CHANGELOG.md
+          git rm -rq "publication/$VERSION"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md CHANGELOG.md
+          git commit -qm "Publication $VERSION"
+          git push -q
+      - name: Annoncer dans les Discussions
+        continue-on-error: true
+        run: |
+          read -r OWNER NAME <<< "${GH_REPO/\// }"
+          gh api graphql -f o="$OWNER" -f n="$NAME" -f query='query($o:String!,$n:String!){repository(owner:$o,name:$n){id discussionCategories(first:25){nodes{id name}} discussions(first:50,states:OPEN){nodes{id category{name}}}}}' > d.json
+          REPO_ID=$(jq -r .data.repository.id d.json)
+          CAT=$(jq -r '.data.repository.discussionCategories.nodes[]|select(.name=="Annonces").id' d.json)
+          test -n "$CAT"
+          for id in $(jq -r '.data.repository.discussions.nodes[]|select(.category.name=="Annonces").id' d.json); do
+            gh api graphql -f id="$id" -f query='mutation($id:ID!){closeDiscussion(input:{discussionId:$id}){clientMutationId}}'
+          done
+          BODY="La version $VERSION est disponible : https://github.com/$GH_REPO/releases/tag/$VERSION"
+          gh api graphql -f r="$REPO_ID" -f c="$CAT" -f t="Traduction française $VERSION" -f b="$BODY" -f query='mutation($r:ID!,$c:ID!,$t:String!,$b:String!){createDiscussion(input:{repositoryId:$r,categoryId:$c,title:$t,body:$b}){discussion{url}}}'

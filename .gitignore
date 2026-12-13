@@ -1,0 +1,16 @@
+# Jamais de ROM ni de sauvegarde
+*.gba
+*.gb
+*.gbc
+*.nds
+*.sav
+*.srm
+*.ss[0-9]
+# Fichiers de travail contenant les textes du jeu
+*.xlsx
+*.csv
+*.zip
+ETAT_DU_PROJET.md
+# Système
+.DS_Store
+__pycache__/

@@ -1,0 +1,22 @@
+name: Proposer une amélioration
+description: Une idée pour la traduction
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Ta version du hack (ROM)
+      options:
+        - Standard
+        - Casual
+        - Performance
+        - Casual + Performance
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée
+    validations:
+      required: true

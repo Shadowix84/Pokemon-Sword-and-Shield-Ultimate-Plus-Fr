@@ -1,0 +1,19 @@
+name: Issue corrigée
+on:
+  issues:
+    types: [labeled]
+permissions:
+  issues: write
+jobs:
+  prevenir:
+    if: github.event.label.name == 'corrigé – prochaine version'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue_number = context.issue.number;
+            await github.rest.issues.createComment({ ...context.repo, issue_number,
+              body: 'C’est corrigé. La correction sera incluse dans la prochaine version.' });
+            for (const name of ['à trier','confirmé','infos manquantes'])
+              await github.rest.issues.removeLabel({ ...context.repo, issue_number, name }).catch(() => {});
