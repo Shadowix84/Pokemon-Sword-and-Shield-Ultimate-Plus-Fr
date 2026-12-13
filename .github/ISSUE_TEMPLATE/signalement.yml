@@ -57,7 +57,7 @@ body:
     id: capture
     attributes:
       label: Capture d'écran
-      description: Glisse une image ici (fortement conseillé).
+      description: Glisse une image ou une courte vidéo ici (fortement conseillé). Si le jeu se fige, joins ta sauvegarde (.sav) dans un fichier .zip.
   - type: input
     id: emulateur
     attributes:

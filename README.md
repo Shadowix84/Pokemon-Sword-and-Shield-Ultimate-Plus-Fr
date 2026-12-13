@@ -187,7 +187,10 @@ PCL.G crée la première version en portugais (2020). Jean Stars la refait avec 
 - KingTapir, thedarkdragon11, DegelAlex, EBaruON, hyo, LibertyTwins, Shiny Miner, Compumaxx, ansh860, Zake, Rycule, Chronoyevsky (WikiGen), Skeli et l'équipe CFRU : éléments et outils du hack, cités par le dépôt officiel.
 - **Shadowix84** : traduction française.
 
-*Projet de fans, sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. Ne partage jamais de ROM ici.*
+Phantonomy **n'a pas encore validé** cette traduction française ; une demande lui a été envoyée.
+
+## Mentions
+Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. La traduction française n'est **pas encore validée** par l'auteur de la version anglaise. Aucune ROM n'est fournie : n'en partage jamais ici. Elle sera modifiée ou retirée à la demande des auteurs du jeu.
 
 ## In English
 An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.

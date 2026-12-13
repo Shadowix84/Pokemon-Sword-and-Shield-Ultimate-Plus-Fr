@@ -45,7 +45,9 @@ jobs:
 
           - **ta version** : celle de la traduction (ex. FR1.2.1.3), et celle du jeu (Standard, Casual, Performance ou Casual + Performance) ;
           - **l'endroit exact** dans le jeu : lieu, personnage, menu ou combat ;
-          - si possible, **une capture d'écran** (glisse l'image dans ta réponse).
+          - **ton émulateur ou ta console** ;
+          - si possible, **une capture d'écran** ou une vidéo ;
+          - si le jeu se fige, **ta sauvegarde** (.sav, dans un fichier .zip).
 
           Réponds simplement ici. Sans réponse d'ici ${JOURS} jours, l'issue sera fermée automatiquement : tu pourras la rouvrir à tout moment.
 
