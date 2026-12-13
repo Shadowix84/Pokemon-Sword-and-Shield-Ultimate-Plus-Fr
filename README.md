@@ -7,11 +7,33 @@ Elle est **faite par une IA et relue par Shadowix84**.
 
 > **Traduction en cours.** Aucun patch français n'est encore disponible.
 
+**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Liens](#liens) · [Crédits](#crédits)
+
+## Avancement
+| Étape | État |
+|---|---|
+| Analyse du jeu (4 versions) | Terminée |
+| Estimation : environ 180 000 mots, 30 lots | Terminée |
+| Noms, menus, combats | À faire |
+| Histoire, puis descriptions et Pokédex | À faire |
+| Tests en jeu et première version | À faire |
+
 ## Le jeu
+Tu pars de Paddoxton pour relever le Défi des Arènes de Galar, avec ton ami et rival Nabil. Au fil des combats, le phénomène Dynamax révèle une menace bien plus grande qu'un tournoi.
+
 - Pokémon des générations 1 à 8, plus la lignée de Pomdorochi, Pondralugon et les starters de Hisui.
 - L'histoire et les arènes d'Épée et Bouclier.
 - L'Île Solitaire de l'Armure et les Terres Enneigées de la Couronne après la Ligue.
 - Dynamax, Gigamax, Méga-Évolution, capacités Z et Ultra-Chimères.
+- DexNav, course automatique avec L, nouvelles musiques, quêtes annexes et chasse aux légendaires.
+
+## Les 4 versions
+| Version | Pour qui | Différence |
+|---|---|---|
+| Standard | L'expérience normale | — |
+| Casual | Jouer plus tranquillement | Deux vendeurs à Brasswick proposent à 1 $ des objets habituellement obtenus en trichant ; Max Repousse à 1 $ |
+| Performance | Limiter les ralentissements, notamment sur matériel réel | Moins d'éléments dans le décor |
+| Casual + Performance | Les deux | Les deux |
 
 ## Comment jouer (quand le patch sortira)
 Il faut appliquer **deux patchs**, l'un après l'autre. Aucune ROM n'est fournie : utilise une copie de *Pokémon Rouge Feu* (USA) obtenue légalement.
@@ -49,14 +71,23 @@ Ta ROM doit correspondre exactement à l'une de ces empreintes.
 
 **Et RetroAchievements ?** Le hack anglais n'est compatible qu'en versions Standard et Performance. Une ROM traduite a une empreinte différente et ne sera probablement pas reconnue.
 
-**Où trouver les Pokémon et les objets ?** Sur le [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) (en anglais).
+**Où trouver les Pokémon et les objets ?** Dans les [guides en français](docs/README.md).
+
+**Le jeu a des bugs ?** Quelques-uns, déjà présents en anglais : [liste et parades](docs/bugs-connus.md).
 
 **J'ai trouvé une erreur.** Ouvre un [signalement](../../issues/new/choose).
+
+## Liens
+- [Hack sur Hackdex](https://www.hackdex.app/hack/sword-and-shield-ultimate-plus) · [Dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) · [Fil PokéCommunity](https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-2.526384/)
+- [Wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) (en anglais) · [Discord du hack](https://discord.gg/5KaesJHx9e) (en anglais)
+
+## Histoire du hack
+PCL.G crée la première version en portugais (2020). Jean Stars la refait avec le moteur CFRU (*SwSh Ultimate*, 2023), puis PCL.G la remanie en *Ultimate Plus* (2024). Phantonomy assure les versions anglaises.
 
 ## Crédits
 - **PCL.G** et **Jean Stars** : création du hack.
 - **Phantonomy** : version anglaise, nouveautés et corrections.
-- KingTapir, hyo, LibertyTwins, Shiny Miner, Compumaxx, ansh860, Zake, Rycule, Chronoyevsky (WikiGen), Skeli et l'équipe CFRU : éléments et outils du hack, cités par le dépôt officiel.
+- KingTapir, thedarkdragon11, DegelAlex, EBaruON, hyo, LibertyTwins, Shiny Miner, Compumaxx, ansh860, Zake, Rycule, Chronoyevsky (WikiGen), Skeli et l'équipe CFRU : éléments et outils du hack, cités par le dépôt officiel.
 - **Shadowix84** : traduction française.
 
 *Projet de fans, sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. Ne partage jamais de ROM ici.*
