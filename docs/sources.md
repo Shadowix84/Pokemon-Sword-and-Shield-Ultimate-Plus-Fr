@@ -33,6 +33,12 @@ Dernière vérification : **14 décembre 2026**.
 - La page d’accueil du wiki indique encore la version **1.2.1.1**.
 - **Kyogre** : le wiki annonce les Terres Sauvages 7 (glace), mais une remarque de la fiche parle des Terres Sauvages 6.
 
+## Contrôle du 14 décembre 2026
+| Contrôle | Résultat |
+|---|---|
+| Noms français (personnages, lieux, objets) comparés aux textes officiels d’Épée et Bouclier avec [PokéCorpus](https://abcboy101.github.io/poke-corpus/) | Vérifiés ; « Shehroz Tower » et les noms de plumes corrigés |
+| Évolutions comparées au wiki, ligne par ligne (461 lignes) | Espèces présentes et niveaux identiques |
+
 ## Pas encore vérifié
 Les lieux, taux, statistiques et méthodes viennent du wiki et **n’ont pas été testés en jeu**.
 

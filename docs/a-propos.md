@@ -23,6 +23,11 @@ La traduction française part de la dernière.
 - Pokédex complétable, avec une récompense de Sonya.
 - Camping, mode pseudo-aléatoire et rencontres moins fréquentes dans les grottes.
 
+## Ce qui facilite la vie
+- Le **Motismart** sert de PC portable : tes boîtes sont accessibles partout.
+- La **Moticyclette aquatique** (route 9, 6 Badges) permet d’aller sur l’eau.
+- La **carte de vol** appelle le taxi Corvaillus.
+
 ## Commandes et astuces
 | Action | Comment |
 |---|---|
