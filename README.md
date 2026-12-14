@@ -18,7 +18,7 @@ Traduction française **de fans, avec l’accord de Phantonomy** (créateur de l
 
 > 🚧 **Traduction en cours** : aucun patch français n'est encore disponible.
 
-> ✅ **Accord** : Phantonomy, auteur de la version anglaise, a donné son accord pour le partage de cette traduction.
+> ✅ **Accord** : Phantonomy, auteur de la version anglaise, a donné son accord pour le partage de cette traduction et pour l’adaptation en français de son wiki.
 
 **Sommaire :** [Aperçu](#aperçu) · [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
 
@@ -203,7 +203,7 @@ PCL.G crée la première version en portugais (2020). Jean Stars la refait avec 
 - KingTapir, thedarkdragon11, DegelAlex, EBaruON, hyo, LibertyTwins, Shiny Miner, Compumaxx, ansh860, Zake, Rycule, Chronoyevsky (WikiGen), Skeli et l'équipe CFRU : éléments et outils du hack, cités par le dépôt officiel.
 - **Shadowix84** : traduction française.
 
-Merci à **Phantonomy** pour son accord.
+Merci à **Phantonomy** pour son accord sur la traduction et sur l’adaptation de son wiki.
 
 ## Mentions
 Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. La traduction française est partagée avec l'accord de l'auteur de la version anglaise. Aucune ROM n'est fournie : n'en partage jamais ici. Elle sera modifiée ou retirée à la demande des auteurs du jeu.
@@ -211,7 +211,7 @@ Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Frea
 ## In English
 A fan-made French translation, shared with Phantonomy's permission, of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.
 
-**Approval:** Phantonomy, author of the English version, has given permission to share this translation.
+**Approval:** Phantonomy, author of the English version, has given permission to share this translation and to translate his wiki into French.
 
 **Releases:** first a demo (the opening area, up to taking the train), then the complete version.
 
