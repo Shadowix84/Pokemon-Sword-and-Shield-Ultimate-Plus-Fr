@@ -1,5 +1,9 @@
 # Questions fréquentes
 
+**Le patch français s’applique-t-il directement sur Rouge Feu ?** Oui, un seul patch : celui de ta version du jeu et de la révision de ta ROM. Voir [Installation](installation.md).
+
+**Ma sauvegarde anglaise marchera-t-elle ?** La traduction ne vise que les textes, donc elle devrait marcher. Ce sera testé avant la première version. Fais toujours une copie de ta sauvegarde.
+
 **Peut-on changer la nature ou le talent d’un Pokémon ?** Il n’y a pas d’aromates, et un Pokémon capturé ne change plus. La Pilule Talent (*Ability Pill*) donne le talent caché au **prochain** Pokémon rencontré ou reçu en échange (pas aux œufs). Le DexNav permet aussi de chercher un talent.
 
 **Comment avoir un starter avec son talent caché ?** Avec le patch *Casual*, tu reçois la Pilule Talent avant le choix : utilise-la avant de choisir. Sans ce patch, redémarre la console avant de parler à Maman jusqu’à ce qu’elle te la donne.

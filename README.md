@@ -24,9 +24,14 @@ Traduction française **de fans, avec l’accord de Phantonomy** (créateur de l
 
 ## Aperçu
 <p align="center">
+  <img src="assets/captures/bienvenue.png" alt="Message de bienvenue en français" width="32%">
+  <img src="assets/captures/professeur.png" alt="Introduction en français" width="32%">
+  <img src="assets/captures/garcon-fille.png" alt="Choix garçon ou fille en français" width="32%">
+</p>
+<p align="center">
+  <img src="assets/captures/prenom.png" alt="Confirmation du prénom en français" width="32%">
   <img src="assets/captures/menu.png" alt="Menu principal en français" width="32%">
   <img src="assets/captures/sac.png" alt="Sac en français" width="32%">
-  <img src="assets/captures/sauvegarde.png" alt="Sauvegarde en français" width="32%">
 </p>
 
 *Captures d’une version de travail : une partie du jeu est encore en anglais.*
@@ -115,62 +120,10 @@ Ta ROM doit correspondre exactement à l'une de ces empreintes.
 | Casual + Performance | `SwSh_patch_[version]_casual_performance_1.0.bps` | `SwSh_patch_[version]_casual_performance_1.1.bps` |
 
 ## Codes cadeaux
-
-**Où les entrer :**
-1. Va à **Winscor** (*Wyndon*).
-2. Entre dans le **Centre Pokémon**.
-3. Parle à l’**objet cadeau** ([voir à quoi il ressemble](https://i.ibb.co/vPydYTf/wyndon-gift.png)).
-4. Tape le code.
-
-<details>
-<summary><b>Voir les 20 codes</b> (révèle des Pokémon)</summary>
-
-| Code | Pokémon | Chromatique |
-|---|---|---|
-| `3211` | Zacian | oui |
-| `4092` | Zamazenta | oui |
-| `4284` | Éthernatos | oui |
-| `4418` | Évoli (niveau 5) | oui |
-| `4493` | Mackogneur | oui |
-| `5377` | Corvaillus | oui |
-| `5563` | Charmilly | oui |
-| `7060` | Victini | non |
-| `7268` | Meloetta | non |
-| `7877` | Diancie | non |
-| `7909` | Hoopa — avec le Vase Scellé | non |
-| `7950` | Marshadow | non |
-| `8033` | Zarude | non |
-| `8992` | Melmetal | oui |
-| `2023` | Dracaufeu | oui |
-| `oizber` | 2 × Sylveroy (cavaliers) | oui |
-| `ufhgdz` | Pikachu de Sacha | oui |
-| `jsvmru` | Rayquaza | oui |
-| `uhqyek` | Deoxys | oui |
-| `bluestars4` | Mewtwo | oui |
-
-</details>
+20 Pokémon à obtenir à Winscor : **[voir les codes](docs/codes-cadeaux.md)** (ils restent les mêmes en français).
 
 ## Questions fréquentes
-<details><summary><b>Quelle version choisir ?</b></summary>
-
-*Standard* est le jeu normal. *Casual* ajoute des vendeurs d'objets à 1 $. *Performance* retire des éléments du décor pour limiter les ralentissements.
-</details>
-<details><summary><b>Le patch français marche-t-il directement sur Rouge Feu ?</b></summary>
-
-Oui : un seul patch, directement sur *Rouge Feu*. Choisis celui de ta version du jeu et de la révision de ta ROM.
-</details>
-<details><summary><b>Ma sauvegarde anglaise marchera-t-elle ?</b></summary>
-
-La traduction ne vise que les textes, donc elle devrait marcher. Ce sera testé avant la première version. Fais toujours une copie de ta sauvegarde.
-</details>
-<details><summary><b>Et RetroAchievements ?</b></summary>
-
-Le hack anglais n'est compatible qu'en Standard et Performance. Une ROM traduite a une empreinte différente et ne sera probablement pas reconnue.
-</details>
-<details><summary><b>Sur quel émulateur jouer ? Le jeu a-t-il des bugs ?</b></summary>
-
-Voir [Installation](docs/installation.md) et [Bugs connus](docs/bugs-connus.md).
-</details>
+Quelle version choisir, sauvegardes, émulateurs, Dynamax, chromatiques : voir la **[FAQ](docs/faq.md)**, l’**[installation](docs/installation.md)** et les **[bugs connus](docs/bugs-connus.md)**.
 
 ## Choix de traduction
 - Tutoiement dans les dialogues, « vous » dans les menus.
@@ -193,9 +146,6 @@ Aucune version publiée. Voir le [journal](CHANGELOG.md).
 ## Liens
 - [Hack sur Hackdex](https://www.hackdex.app/hack/sword-and-shield-ultimate-plus) · [Dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) · [Fil PokéCommunity](https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-2.526384/)
 - [Wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) (en anglais) · [Discord du hack](https://discord.gg/5KaesJHx9e) (en anglais)
-
-## Histoire du hack
-PCL.G crée la première version en portugais (2020). Jean Stars la refait avec le moteur CFRU (*SwSh Ultimate*, 2023), puis PCL.G la remanie en *Ultimate Plus* (2024). Phantonomy assure les versions anglaises.
 
 ## Crédits
 - **PCL.G** et **Jean Stars** : création du hack.
