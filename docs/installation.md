@@ -18,7 +18,7 @@ flowchart TD
 ## Quelle ROM de Rouge Feu ?
 Les deux révisions américaines fonctionnent : chaque patch français existe pour la **1.0** et pour la **1.1**, et les deux donnent exactement le même jeu. Si tu ne connais pas ta révision, essaie un patch ; s’il est refusé, prends l’autre.
 
-## Installer le jeu (quand le patch sortira)
+## Installer le jeu
 1. Procure-toi légalement ta propre ROM de *Pokémon Rouge Feu* (USA).
 2. Ouvre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 3. Choisis ta ROM, puis le patch français (`.bps`) de ta version et de ta révision.

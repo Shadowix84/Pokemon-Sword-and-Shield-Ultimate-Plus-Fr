@@ -14,13 +14,15 @@
 
 Traduction française **de fans, avec l’accord de Phantonomy** (créateur de la version anglaise), du ROM hack GBA **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2, pour ses **quatre versions**, par **Shadowix84**. Elle est faite par une IA et relue par Shadowix84.
 
-> **[Comment jouer](#comment-jouer-quand-le-patch-sortira)** · [Guides](docs/README.md) · 📖 [Pokédex](docs/pokedex/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
+> **[Comment jouer](#comment-jouer)** · [Guides](docs/README.md) · 📖 [Pokédex](docs/pokedex/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
 
+<!-- avant-sortie -->
 > 🚧 **Traduction en cours** : aucun patch français n'est encore disponible.
+<!-- /avant-sortie -->
 
 > ✅ **Accord** : Phantonomy, auteur de la version anglaise, a donné son accord pour le partage de cette traduction et pour l’adaptation en français de son wiki.
 
-**Sommaire :** [Aperçu](#aperçu) · [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
+**Sommaire :** [Aperçu](#aperçu) · [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
 
 ## Aperçu
 <p align="center">
@@ -82,7 +84,7 @@ Tu pars de Paddoxton pour relever le Défi des Arènes de Galar, avec ton ami et
 | Performance | Limiter les ralentissements, notamment sur matériel réel | Moins d'éléments dans le décor |
 | Casual + Performance | Les deux | Les deux |
 
-## Comment jouer (quand le patch sortira)
+## Comment jouer
 **Un seul patch**, à appliquer directement sur *Pokémon Rouge Feu* (USA). Aucune ROM n'est fournie : utilise une copie obtenue légalement.
 
 1. Prends ta ROM *Pokémon Rouge Feu* (USA).
@@ -141,7 +143,10 @@ Quelle version choisir, sauvegardes, émulateurs, Dynamax, chromatiques : voir l
 Tout passe par les [issues](../../issues/new/choose), avec deux formulaires : **bug ou faute**, et **meilleure traduction**. Voir le [guide de contribution](CONTRIBUTING.md). Pour une question, passe par les [Discussions](../../discussions).
 
 ## Historique des versions
+<!-- avant-sortie -->
 Aucune version publiée. Voir le [journal](CHANGELOG.md).
+<!-- /avant-sortie -->
+Voir le [journal](CHANGELOG.md) et les [releases](../../releases).
 
 ## Liens
 - [Hack sur Hackdex](https://www.hackdex.app/hack/sword-and-shield-ultimate-plus) · [Dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) · [Fil PokéCommunity](https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-2.526384/)

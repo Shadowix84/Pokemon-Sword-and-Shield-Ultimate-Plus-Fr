@@ -28,6 +28,16 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: revision
+    attributes:
+      label: Révision de ta ROM Rouge Feu
+      options:
+        - "1.0"
+        - "1.1"
+        - Je ne sais pas
+    validations:
+      required: true
+  - type: dropdown
     id: type
     attributes:
       label: Type de problème
