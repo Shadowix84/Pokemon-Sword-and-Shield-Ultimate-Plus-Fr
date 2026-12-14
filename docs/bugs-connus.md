@@ -13,4 +13,4 @@ Ces bugs existent dans la version anglaise : ils ne viennent pas de la traductio
 | Le DexNav est instable dans les Terres Sauvages | — |
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

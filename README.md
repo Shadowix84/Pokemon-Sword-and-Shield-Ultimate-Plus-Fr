@@ -4,13 +4,15 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/patch-en%20cours-orange" alt="Patch en cours">
+  <img src="https://img.shields.io/badge/accord-Phantonomy-2ea44f" alt="Accord de Phantonomy">
+  <img src="https://img.shields.io/badge/sorties-d%C3%A9mo%20puis%20compl%C3%A8te-d29922" alt="Démo puis version complète">
   <img src="https://img.shields.io/badge/jeu%20anglais-1.2.1.2-1f6feb" alt="Version anglaise 1.2.1.2">
   <img src="https://img.shields.io/badge/versions-4-8250df" alt="4 versions">
 </p>
 
 # Pokémon Sword and Shield Ultimate Plus – Traduction française
 
-Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2, pour ses **quatre versions**, par **Shadowix84**. Elle est faite par une IA et relue par Shadowix84.
+Traduction française **de fans, avec l’accord de Phantonomy** (créateur de la version anglaise), du ROM hack GBA **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2, pour ses **quatre versions**, par **Shadowix84**. Elle est faite par une IA et relue par Shadowix84.
 
 > **[Comment jouer](#comment-jouer-quand-le-patch-sortira)** · [Guides](docs/README.md) · 📖 [Pokédex](docs/pokedex/README.md) · [Signaler un bug](../../issues/new/choose) · 💬 [Discussions](../../discussions) · 🇬🇧 [In English](#in-english)
 
@@ -18,7 +20,16 @@ Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Sh
 
 > ✅ **Accord** : Phantonomy, auteur de la version anglaise, a donné son accord pour le partage de cette traduction.
 
-**Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
+**Sommaire :** [Aperçu](#aperçu) · [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
+
+## Aperçu
+<p align="center">
+  <img src="assets/captures/menu.png" alt="Menu principal en français" width="32%">
+  <img src="assets/captures/sac.png" alt="Sac en français" width="32%">
+  <img src="assets/captures/sauvegarde.png" alt="Sauvegarde en français" width="32%">
+</p>
+
+*Captures d’une version de travail : une partie du jeu est encore en anglais.*
 
 ## Avancement
 Deux sorties sont prévues :
@@ -195,7 +206,7 @@ Merci à **Phantonomy** pour son accord.
 Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. La traduction française est partagée avec l'accord de l'auteur de la version anglaise. Aucune ROM n'est fournie : n'en partage jamais ici. Elle sera modifiée ou retirée à la demande des auteurs du jeu.
 
 ## In English
-An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.
+A fan-made French translation, shared with Phantonomy's permission, of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.
 
 **Approval:** Phantonomy, author of the English version, has given permission to share this translation.
 

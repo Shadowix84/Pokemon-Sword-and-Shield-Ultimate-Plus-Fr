@@ -94,4 +94,4 @@
 | Visibles sur la carte | 50-67 | Limonde de Galar, Mammochon, Onix, Charbi |
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

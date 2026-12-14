@@ -10,4 +10,4 @@ Les cartes sont celles du wiki officiel. Elles ne sont pas copiées ici : les li
 | Couronneige (*Crown Tundra*) | [Voir](https://i.ibb.co/PNKR0dp/crown-tundra-full.png) | [Zones de Couronneige](zones-couronneige.md) |
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

@@ -46,4 +46,4 @@ Le wiki signale que les émulateurs dans le navigateur (comme Eclipse) ne convie
 Garde toujours une copie de l’ancienne sauvegarde.
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

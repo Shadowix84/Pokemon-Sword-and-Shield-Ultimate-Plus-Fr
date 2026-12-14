@@ -74,4 +74,4 @@ Les quatre fossiles de Galar se trouvent aussi ailleurs :
 | Fossile Poisson | Terres Sauvages 2, coin en haut à gauche |
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

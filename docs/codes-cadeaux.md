@@ -32,4 +32,4 @@ Les Pokémon sont au niveau 60 (sauf Évoli). Les codes restent les mêmes en fr
 | `bluestars4` | Mewtwo | oui |
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

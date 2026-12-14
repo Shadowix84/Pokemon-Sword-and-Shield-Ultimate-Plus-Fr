@@ -50,4 +50,4 @@ Health Wing, PV Plus (HP Up), PP Plus (PP Up), Attaque + (X Attack), Poké Poup�
 **Plaques d’Arceus** : à gagner dans les Antres de Raid de la zone d’Expédition Dynamax. **Mémoires de Silvallié** : machines derrière la table où l’on obtient Type:0.
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

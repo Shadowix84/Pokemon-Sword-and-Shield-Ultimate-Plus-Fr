@@ -23,4 +23,4 @@
 **Je suis bloqué.** L’histoire suit de près Épée et Bouclier : une soluce du jeu Switch aide la plupart du temps.
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*

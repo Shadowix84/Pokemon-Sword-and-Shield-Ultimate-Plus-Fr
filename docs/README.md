@@ -23,4 +23,4 @@
 Ces pages adaptent en français le wiki officiel du hack. Voir [Sources et vérifications](sources.md). Une erreur ? [Signale-la](../../../issues/new/choose).
 
 ---
-*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack (non officiel). [Retour aux guides](README.md)*
+*Adapté en français du [wiki officiel](https://ddaretrogamer.github.io/sword-and-shield-ultimate-plus-wiki/) du hack. [Retour aux guides](README.md)*
