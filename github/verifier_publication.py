@@ -32,7 +32,7 @@ for v in versions:
     if not patchs:
         erreurs.append(f'{v} : aucun patch .bps')
     for p in patchs:
-        if not re.fullmatch(rf'SwSh_patch_{re.escape(v)}(_casual|_performance|_casual_performance)?\.bps', p):
+        if not re.fullmatch(rf'SwSh_patch_{re.escape(v)}(_casual|_performance|_casual_performance)?_1\.[01]\.bps', p):
             erreurs.append(f'{v} : nom de patch inattendu : {p}')
 for e in erreurs:
     print('ERREUR :', e)

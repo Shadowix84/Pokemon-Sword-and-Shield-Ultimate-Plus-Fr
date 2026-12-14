@@ -1,6 +1,6 @@
 # Publier une release en un clic : onglet Actions → « Publier une release » → Run workflow → taper la version (ex. FR1.2.1.3).
 # Les fichiers doivent déjà être dans le dépôt, dans publication/<VERSION>/ :
-#   SwSh_patch_<VERSION>.bps, _casual.bps, _performance.bps et _casual_performance.bps (les quatre)
+#   SwSh_patch_<VERSION>[_casual|_performance|_casual_performance]_1.0.bps et _1.1.bps (les huit)
 #   release.md (texte de la release), README.md et CHANGELOG.md
 # Les issues étiquetées « corrigé – prochaine version » sont ajoutées à la rubrique « Corrigé » de la release,
 # puis fermées avec le message « Corrigé dans <VERSION> » et le lien du patch (message 3).
@@ -56,9 +56,11 @@ jobs:
           fi
           PATCHES=""
           for suffixe in "" _casual _performance _casual_performance; do
-            P="$DOSSIER/SwSh_patch_${VERSION}${suffixe}.bps"
-            if [ ! -s "$P" ]; then echo "::error::Patch manquant : $P"; exit 1; fi
-            PATCHES="$PATCHES $P"
+            for rev in 1.0 1.1; do
+              P="$DOSSIER/SwSh_patch_${VERSION}${suffixe}_${rev}.bps"
+              if [ ! -s "$P" ]; then echo "::error::Patch manquant : $P"; exit 1; fi
+              PATCHES="$PATCHES $P"
+            done
           done
           if [ ! -s "$DOSSIER/release.md" ]; then
             echo "::error::Texte de release introuvable : $DOSSIER/release.md"

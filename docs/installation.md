@@ -16,16 +16,15 @@ flowchart TD
 *D’après le schéma du [dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus).*
 
 ## Quelle ROM de Rouge Feu ?
-Les deux révisions américaines fonctionnent : il existe un patch anglais pour la **1.0** et un autre pour la **1.1**, et les deux donnent exactement le même jeu. Si tu ne connais pas ta révision, essaie un patch ; s’il est refusé, prends l’autre.
+Les deux révisions américaines fonctionnent : chaque patch français existe pour la **1.0** et pour la **1.1**, et les deux donnent exactement le même jeu. Si tu ne connais pas ta révision, essaie un patch ; s’il est refusé, prends l’autre.
 
-## Installer le jeu
+## Installer le jeu (quand le patch sortira)
 1. Procure-toi légalement ta propre ROM de *Pokémon Rouge Feu* (USA).
 2. Ouvre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
-3. Choisis ta ROM, puis le patch anglais du hack (`.bps`), et applique-le.
-4. Facultatif : applique le patch *Casual*, *Performance* ou les deux sur le résultat.
-5. Quand il sortira, applique le patch français correspondant à ta version.
+3. Choisis ta ROM, puis le patch français (`.bps`) de ta version et de ta révision.
+4. Applique-le : c’est tout, il n’y a qu’un seul patch.
 
-Vérifie les [empreintes CRC32](../README.md#empreintes-des-rom) si un patch est refusé.
+Vérifie les [empreintes CRC32](../README.md#empreintes-des-rom) si le patch est refusé.
 
 ## Où jouer (conseils du wiki)
 | Appareil | Conseil |

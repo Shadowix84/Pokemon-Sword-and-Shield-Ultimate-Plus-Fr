@@ -10,13 +10,12 @@
 - …
 
 ### Rappel
-Jeu créé par **PCL.G** et **Jean Stars**, version anglaise par **Phantonomy**, traduction française par **Shadowix84** (faite par une IA et relue). [Mention de l'accord : « n'a pas encore validé » ou « validée par Phantonomy »]
+Jeu créé par **PCL.G** et **Jean Stars**, version anglaise par **Phantonomy**, traduction française par **Shadowix84** (faite par une IA et relue). Partagée avec l'accord de Phantonomy.
 
 Aucune ROM n'est fournie.
 
 ### Installation
-1. Applique le patch anglais du hack sur *Rouge Feu* (USA).
-2. Applique le patch français qui correspond à ta version, avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
+Un seul patch, directement sur *Rouge Feu* (USA), avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) : prends celui de ta version du jeu (Standard, Casual, Performance, Casual + Performance) et de la révision de ta ROM (1.0 ou 1.1).
 
 ### Limites connues
 - …

@@ -62,7 +62,7 @@ jobs:
 
           **Pour régler ça :**
           1. Vérifie ta ROM avec les empreintes de la section [Empreintes des ROM](${ROM}) du README ;
-          2. Applique le patch FR qui correspond à ta version (Standard, Casual, Performance ou les deux), puis relance le jeu.
+          2. Applique sur une ROM Rouge Feu propre le patch FR de ta version (Standard, Casual, Performance ou les deux) et de ta révision (1.0 ou 1.1), puis relance le jeu.
 
           Je ferme cette issue. Si le problème est toujours là avec la bonne ROM, rouvre-la en le précisant.
 

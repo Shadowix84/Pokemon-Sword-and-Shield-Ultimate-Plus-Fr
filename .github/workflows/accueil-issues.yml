@@ -71,7 +71,7 @@ jobs:
           Ton issue est bien reçue et **en cours de traitement** : je vérifie le problème dans la version indiquée, puis je te réponds ici.
 
           En attendant, vérifie que :
-          - le patch FR a été appliqué sur la version du jeu anglais qui lui correspond (les empreintes sont [ici](${README})) ;
+          - le patch FR a été appliqué sur la bonne ROM Rouge Feu, 1.0 ou 1.1 (les empreintes sont [ici](${README})) ;
           - la version de la traduction et l'endroit dans le jeu sont bien indiqués.
 
           Tu recevras un nouveau message dès que ce sera corrigé.

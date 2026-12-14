@@ -16,18 +16,23 @@ Traduction française **non officielle** du ROM hack GBA **Pokémon Sword and Sh
 
 > 🚧 **Traduction en cours** : aucun patch français n'est encore disponible.
 
-> ℹ️ **Accord** : Phantonomy, auteur de la version anglaise, **n'a pas encore validé** cette traduction française. Une demande lui a été envoyée ; cette mention sera mise à jour dès sa réponse.
+> ✅ **Accord** : Phantonomy, auteur de la version anglaise, a donné son accord pour le partage de cette traduction.
 
 **Sommaire :** [Le jeu](#le-jeu) · [Versions](#les-4-versions) · [Codes](#codes-cadeaux) · [Installation](#comment-jouer-quand-le-patch-sortira) · [Empreintes](#empreintes-des-rom) · [Guides](docs/README.md) · [FAQ](#questions-fréquentes) · [Choix de traduction](#choix-de-traduction) · [Signaler](#signaler-un-bug-ou-proposer-une-traduction) · [Liens](#liens) · [Crédits](#crédits) · [In English](#in-english)
 
 ## Avancement
+Deux sorties sont prévues :
+1. **Une démo** : le début du jeu, jusqu’au moment de prendre le train.
+2. **La version complète**.
+
 | Étape | État |
 |---|---|
 | Analyse du jeu (4 versions) | Terminée |
 | Estimation : environ 180 000 mots, 30 lots | Terminée |
-| Noms, menus, combats | À faire |
+| Noms, menus, combats | Première passe faite, à tester |
+| Démo : dialogues du début | À faire |
 | Histoire, puis descriptions et Pokédex | À faire |
-| Tests en jeu et première version | À faire |
+| Version complète | À faire |
 
 **Ampleur du travail (estimation) :** environ 180 000 mots, répartis en 30 lots.
 
@@ -59,14 +64,13 @@ Tu pars de Paddoxton pour relever le Défi des Arènes de Galar, avec ton ami et
 | Casual + Performance | Les deux | Les deux |
 
 ## Comment jouer (quand le patch sortira)
-Il faut appliquer **deux patchs**, l'un après l'autre. Aucune ROM n'est fournie : utilise une copie de *Pokémon Rouge Feu* (USA) obtenue légalement.
+**Un seul patch**, à appliquer directement sur *Pokémon Rouge Feu* (USA). Aucune ROM n'est fournie : utilise une copie obtenue légalement.
 
 1. Prends ta ROM *Pokémon Rouge Feu* (USA).
-2. Applique le patch **anglais** du hack, disponible sur le [dépôt officiel](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) ou sur [Hackdex](https://www.hackdex.app/hack/sword-and-shield-ultimate-plus).
-3. Si tu veux la version *Casual* et/ou *Performance*, applique son patch sur le jeu obtenu à l'étape 2.
-4. Applique le patch **français** qui correspond à ta version (page *Releases* de ce dépôt).
+2. Sur la page *Releases* de ce dépôt, prends le patch qui correspond à **ta version du jeu** et à **la révision de ta ROM** (1.0 ou 1.1).
+3. Applique-le avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), qui affiche aussi l'empreinte CRC32 de tes fichiers.
 
-Outil conseillé : [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), qui affiche aussi l'empreinte CRC32 de tes fichiers.
+Il n'y a pas besoin d'appliquer le patch anglais avant.
 
 ## Empreintes des ROM
 
@@ -82,21 +86,19 @@ Les empreintes ont été comparées à celles des patchs officiels ([sources](do
 
 Ta ROM doit correspondre exactement à l'une de ces empreintes.
 
-**Rouge Feu (avant le patch anglais)**
-
-| ROM | CRC32 |
+| ROM de départ | CRC32 |
 |---|---|
 | Rouge Feu USA, révision 0 (1.0) | `DD88761C` |
 | Rouge Feu USA, révision 1 (1.1) | `84EE4776` |
 
-**Jeu anglais 1.2.1.2 (avant le patch français)**
+**Quel patch prendre ?** (`[version]` = numéro de la traduction)
 
-| Version | CRC32 | SHA-1 | Patch français (à venir) |
-|---|---|---|---|
-| Standard | `D854EB09` | `afe4c8e0f9c7186860fcea5f25d8318f5d7929b9` | `SwSh_patch_[version].bps` |
-| Casual | `B3287AF4` | `daa2f89934d2c0447d5271dabeba86bfba04e1fd` | `SwSh_patch_[version]_casual.bps` |
-| Performance | `7E38C5C5` | `4858cc3d7b335bb5eed553861d7a4a17bad9ce2c` | `SwSh_patch_[version]_performance.bps` |
-| Casual + Performance | `08E52A1A` | `932323d1fa3732d8673d1319fa86ed4df41087b9` | `SwSh_patch_[version]_casual_performance.bps` |
+| Version du jeu | Rouge Feu 1.0 | Rouge Feu 1.1 |
+|---|---|---|
+| Standard | `SwSh_patch_[version]_1.0.bps` | `SwSh_patch_[version]_1.1.bps` |
+| Casual | `SwSh_patch_[version]_casual_1.0.bps` | `SwSh_patch_[version]_casual_1.1.bps` |
+| Performance | `SwSh_patch_[version]_performance_1.0.bps` | `SwSh_patch_[version]_performance_1.1.bps` |
+| Casual + Performance | `SwSh_patch_[version]_casual_performance_1.0.bps` | `SwSh_patch_[version]_casual_performance_1.1.bps` |
 
 ## Codes cadeaux
 
@@ -141,7 +143,7 @@ Ta ROM doit correspondre exactement à l'une de ces empreintes.
 </details>
 <details><summary><b>Le patch français marche-t-il directement sur Rouge Feu ?</b></summary>
 
-Non : il faut d'abord le patch anglais, et le patch français qui correspond à ta version.
+Oui : un seul patch, directement sur *Rouge Feu*. Choisis celui de ta version du jeu et de la révision de ta ROM.
 </details>
 <details><summary><b>Ma sauvegarde anglaise marchera-t-elle ?</b></summary>
 
@@ -187,16 +189,18 @@ PCL.G crée la première version en portugais (2020). Jean Stars la refait avec 
 - KingTapir, thedarkdragon11, DegelAlex, EBaruON, hyo, LibertyTwins, Shiny Miner, Compumaxx, ansh860, Zake, Rycule, Chronoyevsky (WikiGen), Skeli et l'équipe CFRU : éléments et outils du hack, cités par le dépôt officiel.
 - **Shadowix84** : traduction française.
 
-Phantonomy **n'a pas encore validé** cette traduction française ; une demande lui a été envoyée.
+Merci à **Phantonomy** pour son accord.
 
 ## Mentions
-Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. La traduction française n'est **pas encore validée** par l'auteur de la version anglaise. Aucune ROM n'est fournie : n'en partage jamais ici. Elle sera modifiée ou retirée à la demande des auteurs du jeu.
+Projet de fans, gratuit et sans but lucratif, sans lien avec Nintendo, Game Freak ou The Pokémon Company. La traduction française est partagée avec l'accord de l'auteur de la version anglaise. Aucune ROM n'est fournie : n'en partage jamais ici. Elle sera modifiée ou retirée à la demande des auteurs du jeu.
 
 ## In English
 An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Sword and Shield Ultimate Plus** 1.2.1.2 (Standard, Casual, Performance and Casual + Performance). It is **work in progress**: no French patch is available yet. The translation is made by an AI and reviewed by Shadowix84.
 
-**Approval:** Phantonomy has **not yet approved** this French translation. A request has been sent; this note will be updated once he replies.
+**Approval:** Phantonomy, author of the English version, has given permission to share this translation.
 
-To play once released: apply the English patch from the [official repository](https://github.com/ddaretrogamer/sword-and-shield-ultimate-plus) to your own FireRed (USA) ROM, then the matching French `.bps` patch. No ROM is distributed here.
+**Releases:** first a demo (the opening area, up to taking the train), then the complete version.
+
+To play once released: apply **one** `.bps` patch from this repository to your own FireRed (USA) ROM, choosing your game version and your ROM revision (1.0 or 1.1). No ROM is distributed here.
 
 **Credits:** PCL.G and Jean Stars (original hack), Phantonomy (English version), Shadowix84 (French translation).

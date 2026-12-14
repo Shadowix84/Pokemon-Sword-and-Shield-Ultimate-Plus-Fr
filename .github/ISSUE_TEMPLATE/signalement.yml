@@ -68,5 +68,5 @@ body:
     attributes:
       label: Vérification
       options:
-        - label: J'ai appliqué le patch anglais sur Rouge Feu, puis le patch FR qui correspond à ma version.
+        - label: J'ai appliqué sur Rouge Feu le patch FR qui correspond à ma version et à ma révision (1.0 ou 1.1).
           required: true
