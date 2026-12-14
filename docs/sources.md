@@ -1,6 +1,6 @@
 # Sources et vérifications
 
-Dernière vérification : **13 décembre 2026**.
+Dernière vérification : **14 décembre 2026**.
 
 ## Sources consultées
 | Source | Consultée |

@@ -65,6 +65,9 @@ Tu pars de Paddoxton pour relever le Défi des Arènes de Galar, avec ton ami et
 - L'Île Solitaire de l'Armure et les Terres Enneigées de la Couronne après la Ligue.
 - Dynamax, Gigamax, Méga-Évolution, capacités Z et Ultra-Chimères.
 - DexNav, course automatique avec L, nouvelles musiques, quêtes annexes et chasse aux légendaires.
+- Camping, mode pseudo-aléatoire, plongée, carte de vol et Expéditions Dynamax retravaillées.
+
+📚 [Histoire du hack, nouveautés, commandes et astuces](docs/a-propos.md)
 
 ## Les 4 versions
 | Version | Pour qui | Différence |
